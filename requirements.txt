@@ -9,3 +9,4 @@ groq
 python-dotenv
 streamlit
 requests
+rank-bm25

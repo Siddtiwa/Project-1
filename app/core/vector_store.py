@@ -6,6 +6,6 @@ chroma_client = chromadb.PersistentClient(
 )
 
 collection = chroma_client.get_or_create_collection(
-    name="document_embeddings",
+    name="documents_bge",
     metadata={"hnsw:space": "cosine"}
 )

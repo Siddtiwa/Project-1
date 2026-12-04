@@ -1,0 +1,2362 @@
+[
+  {
+    "test_number": 1,
+    "question": "What factors must an organization consider when determining the context of its information security management system?",
+    "response": {
+      "question": "What factors must an organization consider when determining the context of its information security management system?",
+      "answer": "The organization must take into account:\n\n* **External and internal issues** that are relevant to its purpose and that influence its ability to achieve the intended outcomes of the ISMS.  \n* **Needs and objectives** of the organization, including its security requirements, the processes it uses, its size and structure, and how the ISMS is integrated with overall management and process design.  \n* **Interested parties** – who they are, what requirements they have (legal, regulatory, contractual, etc.), and which of those requirements will be addressed by the ISMS.  \n* **Interfaces and dependencies** between the organization’s activities and those performed by other organizations.  \n\nThese factors together form the context that the organization must determine when establishing its information security management system.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 51,
+          "dense_distance": 0.1923060417175293,
+          "rrf_score": 0.031024531024531024,
+          "reranker_score": 6.42970085144043
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 53,
+          "dense_distance": 0.17470037937164307,
+          "rrf_score": 0.032266458495966696,
+          "reranker_score": 6.358856201171875
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 39,
+          "dense_distance": 0.13227444887161255,
+          "rrf_score": 0.03177805800756621,
+          "reranker_score": 5.665987968444824
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.2242358922958374,
+          "rrf_score": 0.028814262023217248,
+          "reranker_score": 4.301954746246338
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 82,
+          "dense_distance": 0.21304994821548462,
+          "rrf_score": 0.028991596638655463,
+          "reranker_score": 4.2745890617370605
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 41,
+          "dense_distance": 0.15084218978881836,
+          "rrf_score": 0.02946236559139785,
+          "reranker_score": 3.4227190017700195
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 52,
+          "dense_distance": 0.23226559162139893,
+          "rrf_score": 0.024224945926459983,
+          "reranker_score": 3.099788188934326
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 40,
+          "dense_distance": 0.20461201667785645,
+          "rrf_score": 0.029211087420042643,
+          "reranker_score": 2.8751394748687744
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 46,
+          "dense_distance": 0.20464879274368286,
+          "rrf_score": 0.029857397504456328,
+          "reranker_score": 2.647152900695801
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 78,
+          "dense_distance": 0.21614092588424683,
+          "rrf_score": 0.023985497141263423,
+          "reranker_score": 2.153686761856079
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 83,
+          "dense_distance": 0.23752838373184204,
+          "rrf_score": 0.02684684684684685,
+          "reranker_score": 1.8971880674362183
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 77,
+          "dense_distance": 0.25826388597488403,
+          "rrf_score": 0.02475171886936593,
+          "reranker_score": 1.7355709075927734
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 54,
+          "dense_distance": 0.25206059217453003,
+          "rrf_score": 0.02638888888888889,
+          "reranker_score": 1.5122771263122559
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 91,
+          "dense_distance": 0.2528187036514282,
+          "rrf_score": 0.012345679012345678,
+          "reranker_score": 0.5957773327827454
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 55,
+          "dense_distance": 0.2061486840248108,
+          "rrf_score": 0.02819138376017471,
+          "reranker_score": 0.5244735479354858
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 2,
+    "question": "How should an organization identify the interested parties relevant to its ISMS?",
+    "response": {
+      "question": "How should an organization identify the interested parties relevant to its ISMS?",
+      "answer": "The organization must determine which interested parties are relevant to its information security management system.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 52,
+          "dense_distance": 0.18812423944473267,
+          "rrf_score": 0.03278688524590164,
+          "reranker_score": 4.995447158813477
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 135,
+          "dense_distance": 0.3614962697029114,
+          "rrf_score": 0.024449182658137884,
+          "reranker_score": 0.983025848865509
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 9,
+          "dense_distance": 0.2512567639350891,
+          "rrf_score": 0.031754032258064516,
+          "reranker_score": 0.8924140334129333
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 115,
+          "dense_distance": 0.32905662059783936,
+          "rrf_score": 0.02702702702702703,
+          "reranker_score": 0.7015740871429443
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 51,
+          "dense_distance": 0.28446733951568604,
+          "rrf_score": 0.031024531024531024,
+          "reranker_score": -1.5490877628326416
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 138,
+          "dense_distance": 0.3523106575012207,
+          "rrf_score": 0.024696835255841466,
+          "reranker_score": -2.1855788230895996
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 109,
+          "dense_distance": null,
+          "rrf_score": 0.014285714285714285,
+          "reranker_score": -3.6983590126037598
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 42,
+          "dense_distance": 0.33226269483566284,
+          "rrf_score": 0.02393162393162393,
+          "reranker_score": -4.666745185852051
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 100,
+          "dense_distance": 0.31892478466033936,
+          "rrf_score": 0.03057889822595705,
+          "reranker_score": -5.681399822235107
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 82,
+          "dense_distance": 0.3194236159324646,
+          "rrf_score": 0.029877369007803793,
+          "reranker_score": -5.9510602951049805
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 60,
+          "dense_distance": null,
+          "rrf_score": 0.013888888888888888,
+          "reranker_score": -5.9985246658325195
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 136,
+          "dense_distance": null,
+          "rrf_score": 0.016129032258064516,
+          "reranker_score": -6.255472183227539
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 53,
+          "dense_distance": 0.2989516258239746,
+          "rrf_score": 0.027673192771084338,
+          "reranker_score": -6.829867839813232
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 137,
+          "dense_distance": null,
+          "rrf_score": 0.0136986301369863,
+          "reranker_score": -6.88798189163208
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 112,
+          "dense_distance": 0.3305400609970093,
+          "rrf_score": 0.013333333333333334,
+          "reranker_score": -6.892332077026367
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 3,
+    "question": "What factors must be considered when defining the scope of an ISMS?",
+    "response": {
+      "question": "What factors must be considered when defining the scope of an ISMS?",
+      "answer": "When defining the scope of an ISMS, an organization must consider:\n\n1. **External and internal issues** relevant to its purpose (from Clause 4.1).  \n2. **Requirements** of interested parties and other relevant clauses (from Clause 4.2).  \n3. **Interfaces and dependencies** between the organization’s activities and those performed by other organizations (from Clause 4.3).  \n\nThe resulting scope must be documented.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 53,
+          "dense_distance": 0.19511085748672485,
+          "rrf_score": 0.03278688524590164,
+          "reranker_score": -0.49427562952041626
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 54,
+          "dense_distance": 0.24272841215133667,
+          "rrf_score": 0.0304147465437788,
+          "reranker_score": -4.532167911529541
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 47,
+          "dense_distance": 0.2997933030128479,
+          "rrf_score": 0.0315136476426799,
+          "reranker_score": -5.858081340789795
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 39,
+          "dense_distance": 0.3207303285598755,
+          "rrf_score": 0.029273504273504274,
+          "reranker_score": -6.485442161560059
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 97,
+          "dense_distance": 0.320523202419281,
+          "rrf_score": 0.029709507042253523,
+          "reranker_score": -6.689085483551025
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 46,
+          "dense_distance": 0.24865257740020752,
+          "rrf_score": 0.030798389007344232,
+          "reranker_score": -6.773550510406494
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 9,
+          "dense_distance": 0.3124798536300659,
+          "rrf_score": 0.028594771241830064,
+          "reranker_score": -7.84056282043457
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 41,
+          "dense_distance": 0.3230167627334595,
+          "rrf_score": 0.02803921568627451,
+          "reranker_score": -8.391796112060547
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 6,
+          "dense_distance": null,
+          "rrf_score": 0.011235955056179775,
+          "reranker_score": -8.6640043258667
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 51,
+          "dense_distance": 0.3173506259918213,
+          "rrf_score": 0.027984344422700584,
+          "reranker_score": -8.954977035522461
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 40,
+          "dense_distance": 0.3286951184272766,
+          "rrf_score": 0.02690501986276634,
+          "reranker_score": -8.96670913696289
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 164,
+          "dense_distance": 0.34124165773391724,
+          "rrf_score": 0.012048192771084338,
+          "reranker_score": -9.654462814331055
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 115,
+          "dense_distance": null,
+          "rrf_score": 0.012345679012345678,
+          "reranker_score": -9.911580085754395
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.32297515869140625,
+          "rrf_score": 0.023317435082140965,
+          "reranker_score": -9.936702728271484
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 66,
+          "dense_distance": 0.32527899742126465,
+          "rrf_score": 0.02667140825035562,
+          "reranker_score": -10.021455764770508
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 4,
+    "question": "What commitments must an organization's information security policy include?",
+    "response": {
+      "question": "What commitments must an organization's information security policy include?",
+      "answer": "The policy must contain commitments to:\n\n1. **Satisfy all applicable information‑security requirements** (legal, regulatory, contractual, etc.).  \n2. **Continuously improve** the information‑security management system.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 59,
+          "dense_distance": 0.16975778341293335,
+          "rrf_score": 0.03225806451612903,
+          "reranker_score": 6.315185546875
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 60,
+          "dense_distance": 0.1693701148033142,
+          "rrf_score": 0.030679156908665108,
+          "reranker_score": 5.868984222412109
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 56,
+          "dense_distance": 0.19046688079833984,
+          "rrf_score": 0.03036576949620428,
+          "reranker_score": 4.532634258270264
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": 0.2299383282661438,
+          "rrf_score": 0.02813852813852814,
+          "reranker_score": 2.938406467437744
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 127,
+          "dense_distance": 0.24492883682250977,
+          "rrf_score": 0.014084507042253521,
+          "reranker_score": 2.82806396484375
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 81,
+          "dense_distance": 0.2809295058250427,
+          "rrf_score": 0.026419626007891578,
+          "reranker_score": 2.768996238708496
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 135,
+          "dense_distance": 0.2867521643638611,
+          "rrf_score": 0.026140526140526144,
+          "reranker_score": 2.6565957069396973
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 111,
+          "dense_distance": 0.27654826641082764,
+          "rrf_score": 0.024099883855981417,
+          "reranker_score": 2.6103572845458984
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 58,
+          "dense_distance": 0.265163779258728,
+          "rrf_score": 0.01282051282051282,
+          "reranker_score": 2.2532050609588623
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 52,
+          "dense_distance": 0.2917577624320984,
+          "rrf_score": 0.022549760644998737,
+          "reranker_score": 2.1044912338256836
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 83,
+          "dense_distance": 0.25848203897476196,
+          "rrf_score": 0.029726775956284153,
+          "reranker_score": 1.7182444334030151
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 131,
+          "dense_distance": 0.2397557497024536,
+          "rrf_score": 0.02782608695652174,
+          "reranker_score": 1.2124898433685303
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 82,
+          "dense_distance": 0.2815712094306946,
+          "rrf_score": 0.024877149877149878,
+          "reranker_score": 1.059640645980835
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 57,
+          "dense_distance": 0.21373307704925537,
+          "rrf_score": 0.02738970588235294,
+          "reranker_score": 1.0430245399475098
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 109,
+          "dense_distance": 0.2724848985671997,
+          "rrf_score": 0.02341091602014428,
+          "reranker_score": 0.8668158650398254
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 5,
+    "question": "Who is responsible for ensuring that information security responsibilities and authorities are assigned and communicated?",
+    "response": {
+      "question": "Who is responsible for ensuring that information security responsibilities and authorities are assigned and communicated?",
+      "answer": "Top management is responsible for ensuring that information security responsibilities and authorities are assigned and communicated.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 61,
+          "dense_distance": 0.14448779821395874,
+          "rrf_score": 0.03278688524590164,
+          "reranker_score": 8.752738952636719
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 62,
+          "dense_distance": 0.21936142444610596,
+          "rrf_score": 0.03200204813108039,
+          "reranker_score": 4.177506446838379
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 137,
+          "dense_distance": 0.3031923770904541,
+          "rrf_score": 0.025625000000000002,
+          "reranker_score": 3.794801950454712
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 111,
+          "dense_distance": 0.22756725549697876,
+          "rrf_score": 0.03055037313432836,
+          "reranker_score": 2.4571428298950195
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 110,
+          "dense_distance": 0.21142631769180298,
+          "rrf_score": 0.03021353930031804,
+          "reranker_score": 0.7897316813468933
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 57,
+          "dense_distance": 0.27158212661743164,
+          "rrf_score": 0.03036576949620428,
+          "reranker_score": -0.3482191860675812
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 56,
+          "dense_distance": 0.280925452709198,
+          "rrf_score": 0.02871794871794872,
+          "reranker_score": -0.38256919384002686
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 134,
+          "dense_distance": 0.281435489654541,
+          "rrf_score": 0.026144907723855092,
+          "reranker_score": -0.7549946308135986
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 136,
+          "dense_distance": null,
+          "rrf_score": 0.014705882352941176,
+          "reranker_score": -0.7860017418861389
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 91,
+          "dense_distance": 0.3016365170478821,
+          "rrf_score": 0.02180353122407868,
+          "reranker_score": -0.8361890316009521
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 123,
+          "dense_distance": 0.2741328477859497,
+          "rrf_score": 0.0273972602739726,
+          "reranker_score": -0.9368738532066345
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 60,
+          "dense_distance": 0.29309403896331787,
+          "rrf_score": 0.011494252873563218,
+          "reranker_score": -1.23288893699646
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 109,
+          "dense_distance": null,
+          "rrf_score": 0.013157894736842105,
+          "reranker_score": -1.4957774877548218
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 86,
+          "dense_distance": 0.272280752658844,
+          "rrf_score": 0.02797339593114241,
+          "reranker_score": -1.747711420059204
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 135,
+          "dense_distance": 0.28532230854034424,
+          "rrf_score": 0.0227214377406932,
+          "reranker_score": -1.8172430992126465
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 6,
+    "question": "What must an organization consider when establishing its information security objectives?",
+    "response": {
+      "question": "What must an organization consider when establishing its information security objectives?",
+      "answer": "An organization must consider the following when establishing its information security objectives:\n\n* **Alignment with the information security policy** – objectives must be consistent with the policy (Section 6.2 a, Section 5.7 b).  \n* **Measurability** – objectives should be measurable if practicable (Section 6.2 b).  \n* **Applicable requirements and risk context** – they must take into account applicable information‑security requirements, the results of risk assessment and risk treatment, and the external and internal issues relevant to the organization (Sections 6.2 c, 5.1, 6.1 a).  \n* **Monitoring, communication and updating** – objectives must be monitored, communicated, and updated as appropriate (Sections 6.2 d‑f).  \n* **Documentation** – objectives must be available as documented information and retained (Section 6.2 g).  \n\nThese elements together ensure that the objectives are relevant, actionable, and integrated into the organization’s overall information‑security management system.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": 0.12981992959976196,
+          "rrf_score": 0.030679156908665108,
+          "reranker_score": 7.452124118804932
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 53,
+          "dense_distance": 0.21489286422729492,
+          "rrf_score": 0.030621785881252923,
+          "reranker_score": 6.891653537750244
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 75,
+          "dense_distance": 0.17371076345443726,
+          "rrf_score": 0.032266458495966696,
+          "reranker_score": 6.424982070922852
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 39,
+          "dense_distance": 0.21899694204330444,
+          "rrf_score": 0.027783137179239824,
+          "reranker_score": 5.988472938537598
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.21278661489486694,
+          "rrf_score": 0.03007688828584351,
+          "reranker_score": 5.6995344161987305
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 51,
+          "dense_distance": 0.2704199552536011,
+          "rrf_score": 0.024321266968325792,
+          "reranker_score": 5.692612648010254
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 59,
+          "dense_distance": 0.16680026054382324,
+          "rrf_score": 0.0315136476426799,
+          "reranker_score": 5.366429328918457
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 56,
+          "dense_distance": 0.24725472927093506,
+          "rrf_score": 0.024184149184149184,
+          "reranker_score": 4.692264556884766
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 78,
+          "dense_distance": 0.21422231197357178,
+          "rrf_score": 0.014705882352941176,
+          "reranker_score": 4.135565757751465
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 41,
+          "dense_distance": 0.22641581296920776,
+          "rrf_score": 0.024934585193166076,
+          "reranker_score": 3.992441415786743
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 55,
+          "dense_distance": 0.23214364051818848,
+          "rrf_score": 0.025528455284552845,
+          "reranker_score": 3.9439969062805176
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 38,
+          "dense_distance": 0.18910622596740723,
+          "rrf_score": 0.03125763125763126,
+          "reranker_score": 3.7076096534729004
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 46,
+          "dense_distance": 0.19811683893203735,
+          "rrf_score": 0.02964426877470356,
+          "reranker_score": 3.569209098815918
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 111,
+          "dense_distance": 0.24627023935317993,
+          "rrf_score": 0.011764705882352941,
+          "reranker_score": 3.5486598014831543
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 82,
+          "dense_distance": 0.2296900749206543,
+          "rrf_score": 0.028438886647841874,
+          "reranker_score": 3.2424259185791016
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 7,
+    "question": "What information must be determined when planning how to achieve information security objectives?",
+    "response": {
+      "question": "What information must be determined when planning how to achieve information security objectives?",
+      "answer": "When planning how to achieve its information‑security objectives, the organization must determine:\n\n* **What will be done** – the specific actions or measures to be taken.  \n* **What resources will be required** – people, equipment, budget, etc.  \n* **Who will be responsible** – the individuals or roles accountable for each action.  \n* **When it will be completed** – the schedule or deadlines for each action.  \n* **How the results will be evaluated** – the criteria and methods for assessing whether the objectives have been met.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 75,
+          "dense_distance": 0.12566161155700684,
+          "rrf_score": 0.03252247488101534,
+          "reranker_score": 8.579028129577637
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": 0.12259876728057861,
+          "rrf_score": 0.032018442622950824,
+          "reranker_score": 7.348488807678223
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 76,
+          "dense_distance": 0.1884852647781372,
+          "rrf_score": 0.031754032258064516,
+          "reranker_score": 4.976210594177246
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.2192201018333435,
+          "rrf_score": 0.029857397504456328,
+          "reranker_score": 4.0320234298706055
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 15,
+          "dense_distance": 0.1709626317024231,
+          "rrf_score": 0.031746031746031744,
+          "reranker_score": 3.1559903621673584
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 88,
+          "dense_distance": 0.2601025104522705,
+          "rrf_score": 0.02482636323333826,
+          "reranker_score": 2.9120521545410156
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 126,
+          "dense_distance": 0.23064696788787842,
+          "rrf_score": 0.027479766610201392,
+          "reranker_score": 1.657905101776123
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 39,
+          "dense_distance": 0.25404083728790283,
+          "rrf_score": 0.022574508560558024,
+          "reranker_score": 1.1415789127349854
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 83,
+          "dense_distance": 0.22667765617370605,
+          "rrf_score": 0.02817460317460317,
+          "reranker_score": 0.7646433115005493
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 77,
+          "dense_distance": 0.2455589771270752,
+          "rrf_score": 0.02591362126245847,
+          "reranker_score": 0.6972718238830566
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 53,
+          "dense_distance": 0.2267027497291565,
+          "rrf_score": 0.026742734890354787,
+          "reranker_score": 0.5195881128311157
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 59,
+          "dense_distance": 0.19790899753570557,
+          "rrf_score": 0.030090497737556562,
+          "reranker_score": 0.4904944896697998
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 56,
+          "dense_distance": 0.25399625301361084,
+          "rrf_score": 0.02397163120567376,
+          "reranker_score": 0.39838719367980957
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 64,
+          "dense_distance": 0.2657278776168823,
+          "rrf_score": 0.023888428610880974,
+          "reranker_score": -0.5070574879646301
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 82,
+          "dense_distance": 0.23058009147644043,
+          "rrf_score": 0.02854251012145749,
+          "reranker_score": -0.5608067512512207
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 8,
+    "question": "What must an organization do to ensure that people performing work under its control are competent?",
+    "response": {
+      "question": "What must an organization do to ensure that people performing work under its control are competent?",
+      "answer": "To ensure competence, an organization must:\n\n1. **Determine** the necessary competence required for each role that affects information security.  \n2. **Ensure** that employees possess that competence through appropriate education, training, or experience.  \n3. **Take actions** to acquire any missing competence and **evaluate** the effectiveness of those actions.  \n4. **Maintain documented evidence** of each person’s competence.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 79,
+          "dense_distance": 0.21067005395889282,
+          "rrf_score": 0.03278688524590164,
+          "reranker_score": 7.5903239250183105
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 81,
+          "dense_distance": 0.29361921548843384,
+          "rrf_score": 0.031746031746031744,
+          "reranker_score": 3.2137508392333984
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 91,
+          "dense_distance": 0.33128708600997925,
+          "rrf_score": 0.029827662395050816,
+          "reranker_score": -0.4232238829135895
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 80,
+          "dense_distance": 0.2960438132286072,
+          "rrf_score": 0.027529761904761904,
+          "reranker_score": -2.02518892288208
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 134,
+          "dense_distance": 0.3500875234603882,
+          "rrf_score": 0.022893772893772896,
+          "reranker_score": -2.071199893951416
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 111,
+          "dense_distance": 0.2911544442176819,
+          "rrf_score": 0.016129032258064516,
+          "reranker_score": -2.0934975147247314
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 139,
+          "dense_distance": 0.3327444791793823,
+          "rrf_score": 0.02666666666666667,
+          "reranker_score": -2.108368158340454
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 133,
+          "dense_distance": 0.3036015033721924,
+          "rrf_score": 0.029273504273504274,
+          "reranker_score": -2.4866085052490234
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 135,
+          "dense_distance": 0.350608766078949,
+          "rrf_score": 0.011764705882352941,
+          "reranker_score": -2.566676616668701
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 90,
+          "dense_distance": 0.3326603174209595,
+          "rrf_score": 0.023717595146166573,
+          "reranker_score": -3.416109561920166
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 86,
+          "dense_distance": 0.359366238117218,
+          "rrf_score": 0.021136945155189678,
+          "reranker_score": -3.606968402862549
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 137,
+          "dense_distance": 0.31413066387176514,
+          "rrf_score": 0.027583600982429624,
+          "reranker_score": -3.883866786956787
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 114,
+          "dense_distance": 0.3470696210861206,
+          "rrf_score": 0.012048192771084338,
+          "reranker_score": -3.930569887161255
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 94,
+          "dense_distance": 0.31532275676727295,
+          "rrf_score": 0.027479766610201392,
+          "reranker_score": -4.0370917320251465
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 61,
+          "dense_distance": 0.32648056745529175,
+          "rrf_score": 0.02797339593114241,
+          "reranker_score": -4.079298973083496
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 9,
+    "question": "What should employees be aware of regarding the information security management system?",
+    "response": {
+      "question": "What should employees be aware of regarding the information security management system?",
+      "answer": "Employees should know:\n\n- The organization’s information security policy.  \n- How their work contributes to the effectiveness of the information‑security management system and the benefits of improved security performance.  \n- The implications of not conforming to the system’s requirements.  \n\nThey should also receive appropriate awareness, education, training and regular updates on the policy, topic‑specific policies and procedures relevant to their job.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 81,
+          "dense_distance": 0.20549869537353516,
+          "rrf_score": 0.03252247488101534,
+          "reranker_score": 7.090534210205078
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 41,
+          "dense_distance": 0.20355135202407837,
+          "rrf_score": 0.030679156908665108,
+          "reranker_score": 3.283752202987671
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 135,
+          "dense_distance": 0.25818049907684326,
+          "rrf_score": 0.014705882352941176,
+          "reranker_score": 3.222235679626465
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 40,
+          "dense_distance": 0.2631600499153137,
+          "rrf_score": 0.02513105149552883,
+          "reranker_score": 2.5392284393310547
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 39,
+          "dense_distance": 0.25658392906188965,
+          "rrf_score": 0.025914384123339348,
+          "reranker_score": 2.4327924251556396
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 55,
+          "dense_distance": 0.23214781284332275,
+          "rrf_score": 0.028958333333333336,
+          "reranker_score": 2.25972843170166
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 56,
+          "dense_distance": 0.2761644124984741,
+          "rrf_score": 0.027692895339954164,
+          "reranker_score": 1.908388614654541
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 111,
+          "dense_distance": 0.269750714302063,
+          "rrf_score": 0.013333333333333334,
+          "reranker_score": 1.3114819526672363
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 99,
+          "dense_distance": 0.26477426290512085,
+          "rrf_score": 0.014084507042253521,
+          "reranker_score": 1.2602338790893555
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.2698776125907898,
+          "rrf_score": 0.02277327935222672,
+          "reranker_score": 1.2342255115509033
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 57,
+          "dense_distance": 0.268815279006958,
+          "rrf_score": 0.028850145288501453,
+          "reranker_score": 1.2155447006225586
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 38,
+          "dense_distance": 0.22133326530456543,
+          "rrf_score": 0.02736726874657909,
+          "reranker_score": 1.1747043132781982
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 78,
+          "dense_distance": 0.2562960982322693,
+          "rrf_score": 0.02728937728937729,
+          "reranker_score": 1.1741328239440918
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 103,
+          "dense_distance": 0.31087708473205566,
+          "rrf_score": 0.02220873786407767,
+          "reranker_score": 1.1701489686965942
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 88,
+          "dense_distance": null,
+          "rrf_score": 0.016129032258064516,
+          "reranker_score": 1.1313424110412598
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 10,
+    "question": "What controls must an organization apply to documented information?",
+    "response": {
+      "question": "What controls must an organization apply to documented information?",
+      "answer": "**Controls an organization must apply to documented information**\n\n1. **Availability & suitability** – ensure the information is available and suitable for use where and when it is needed.  \n2. **Protection** – safeguard against loss of confidentiality, improper use, or loss of integrity.  \n3. **Distribution, access, retrieval and use** – control who can view or modify the documents and how they are accessed.  \n4. **Storage and preservation** – preserve legibility and ensure proper storage conditions.  \n5. **Control of changes** – implement version control and other change‑management procedures.  \n6. **Retention and disposition** – determine retention periods and dispose of documents appropriately.  \n\nThese controls collectively ensure that documented information is properly managed throughout its lifecycle.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 86,
+          "dense_distance": 0.1348312497138977,
+          "rrf_score": 0.029051670471052088,
+          "reranker_score": 7.163187503814697
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 88,
+          "dense_distance": 0.1723346710205078,
+          "rrf_score": 0.03021353930031804,
+          "reranker_score": 6.859969139099121
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 114,
+          "dense_distance": 0.2266872525215149,
+          "rrf_score": 0.024414620217018845,
+          "reranker_score": 5.937644958496094
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 111,
+          "dense_distance": 0.19886553287506104,
+          "rrf_score": 0.03076923076923077,
+          "reranker_score": 5.72341251373291
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 127,
+          "dense_distance": 0.24450773000717163,
+          "rrf_score": 0.02375,
+          "reranker_score": 5.2882795333862305
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 90,
+          "dense_distance": 0.25891250371932983,
+          "rrf_score": 0.021363636363636362,
+          "reranker_score": 4.804123401641846
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 124,
+          "dense_distance": 0.2671956419944763,
+          "rrf_score": 0.022809278350515466,
+          "reranker_score": 4.535386562347412
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 140,
+          "dense_distance": 0.2505648136138916,
+          "rrf_score": 0.023411829134720702,
+          "reranker_score": 4.067321300506592
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 115,
+          "dense_distance": 0.2180711030960083,
+          "rrf_score": 0.026830135039090264,
+          "reranker_score": 3.617675304412842
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 83,
+          "dense_distance": 0.19375568628311157,
+          "rrf_score": 0.031746031746031744,
+          "reranker_score": 3.499598264694214
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 87,
+          "dense_distance": 0.20770323276519775,
+          "rrf_score": 0.015151515151515152,
+          "reranker_score": 3.0976338386535645
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 113,
+          "dense_distance": 0.23097145557403564,
+          "rrf_score": 0.027799227799227798,
+          "reranker_score": 2.988271951675415
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 110,
+          "dense_distance": 0.2452312707901001,
+          "rrf_score": 0.023684210526315787,
+          "reranker_score": 2.7290070056915283
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 109,
+          "dense_distance": 0.24877488613128662,
+          "rrf_score": 0.012195121951219513,
+          "reranker_score": 2.4537792205810547
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 125,
+          "dense_distance": 0.26280736923217773,
+          "rrf_score": 0.022363818090954522,
+          "reranker_score": 2.3800864219665527
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 11,
+    "question": "What criteria must an organization establish when defining its information security risk assessment process?",
+    "response": {
+      "question": "What criteria must an organization establish when defining its information security risk assessment process?",
+      "answer": "The organization must establish **information security risk criteria** that include:\n\n1. **Risk acceptance criteria** – the thresholds or conditions under which a risk is considered acceptable.  \n2. **Criteria for performing information security risk assessments** – the rules and methods that guide how risk assessments are carried out.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 65,
+          "dense_distance": 0.06869935989379883,
+          "rrf_score": 0.03278688524590164,
+          "reranker_score": 9.161340713500977
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 92,
+          "dense_distance": 0.14165270328521729,
+          "rrf_score": 0.03200204813108039,
+          "reranker_score": 7.085408687591553
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 69,
+          "dense_distance": 0.16284137964248657,
+          "rrf_score": 0.03125,
+          "reranker_score": 5.736743927001953
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": 0.18869876861572266,
+          "rrf_score": 0.029857397504456328,
+          "reranker_score": 4.476092338562012
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 53,
+          "dense_distance": 0.22936373949050903,
+          "rrf_score": 0.027598020555767037,
+          "reranker_score": 4.168230056762695
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 68,
+          "dense_distance": 0.16630315780639648,
+          "rrf_score": 0.0315136476426799,
+          "reranker_score": 4.167507171630859
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 66,
+          "dense_distance": 0.1488419771194458,
+          "rrf_score": 0.03125763125763126,
+          "reranker_score": 3.6568915843963623
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 46,
+          "dense_distance": 0.19577860832214355,
+          "rrf_score": 0.027051561365286855,
+          "reranker_score": 3.349611282348633
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.21875524520874023,
+          "rrf_score": 0.025856389986824768,
+          "reranker_score": 3.194565773010254
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 67,
+          "dense_distance": 0.19463211297988892,
+          "rrf_score": 0.029211087420042643,
+          "reranker_score": 3.126741409301758
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 73,
+          "dense_distance": 0.22886145114898682,
+          "rrf_score": 0.028850145288501453,
+          "reranker_score": 3.002234935760498
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 93,
+          "dense_distance": 0.23092639446258545,
+          "rrf_score": 0.02581612258494337,
+          "reranker_score": 1.955948829650879
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 124,
+          "dense_distance": 0.23297911882400513,
+          "rrf_score": 0.023739701159056,
+          "reranker_score": 1.676295518875122
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 51,
+          "dense_distance": null,
+          "rrf_score": 0.010869565217391304,
+          "reranker_score": 1.579557180404663
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 59,
+          "dense_distance": 0.2210782766342163,
+          "rrf_score": 0.027071520029266508,
+          "reranker_score": 1.4109679460525513
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 12,
+    "question": "How must an organization ensure that repeated risk assessments produce consistent results?",
+    "response": {
+      "question": "How must an organization ensure that repeated risk assessments produce consistent results?",
+      "answer": "The organization must ensure that repeated information‑security risk assessments produce **consistent, valid and comparable results**.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 65,
+          "dense_distance": 0.2615930438041687,
+          "rrf_score": 0.03278688524590164,
+          "reranker_score": 6.696435928344727
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 92,
+          "dense_distance": 0.27946633100509644,
+          "rrf_score": 0.03225806451612903,
+          "reranker_score": 1.90782630443573
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 94,
+          "dense_distance": 0.31190401315689087,
+          "rrf_score": 0.03007688828584351,
+          "reranker_score": -0.09068882465362549
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 69,
+          "dense_distance": 0.34747636318206787,
+          "rrf_score": 0.027820121951219513,
+          "reranker_score": -1.3993213176727295
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": 0.35677075386047363,
+          "rrf_score": 0.02664576802507837,
+          "reranker_score": -1.5114922523498535
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 68,
+          "dense_distance": 0.29260414838790894,
+          "rrf_score": 0.028693528693528692,
+          "reranker_score": -1.8498072624206543
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 93,
+          "dense_distance": 0.33137714862823486,
+          "rrf_score": 0.028577260665441927,
+          "reranker_score": -3.3892054557800293
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 73,
+          "dense_distance": 0.330346941947937,
+          "rrf_score": 0.026785714285714288,
+          "reranker_score": -4.355958938598633
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 67,
+          "dense_distance": 0.34384703636169434,
+          "rrf_score": 0.02658450704225352,
+          "reranker_score": -4.575767517089844
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.3608488440513611,
+          "rrf_score": 0.021858576206402296,
+          "reranker_score": -4.5803399085998535
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 95,
+          "dense_distance": 0.3410490155220032,
+          "rrf_score": 0.025353016688061617,
+          "reranker_score": -5.186399459838867
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 66,
+          "dense_distance": 0.3133047819137573,
+          "rrf_score": 0.02628900949796472,
+          "reranker_score": -6.057647705078125
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 14,
+          "dense_distance": 0.3380799889564514,
+          "rrf_score": 0.02574682290807064,
+          "reranker_score": -6.167745590209961
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 91,
+          "dense_distance": 0.3844311237335205,
+          "rrf_score": 0.02303732303732304,
+          "reranker_score": -6.510478973388672
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 101,
+          "dense_distance": 0.33904802799224854,
+          "rrf_score": 0.02761904761904762,
+          "reranker_score": -6.8183112144470215
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 13,
+    "question": "What three aspects must an organization evaluate when analysing information security risks?",
+    "response": {
+      "question": "What three aspects must an organization evaluate when analysing information security risks?",
+      "answer": "The organization must evaluate:\n\n1. The potential consequences of each risk.  \n2. The realistic likelihood of the risk occurring.  \n3. The resulting level of risk (combining consequence and likelihood).",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 68,
+          "dense_distance": 0.20166128873825073,
+          "rrf_score": 0.029957522915269395,
+          "reranker_score": 4.951391220092773
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 65,
+          "dense_distance": 0.19165992736816406,
+          "rrf_score": 0.0315136476426799,
+          "reranker_score": 4.341378211975098
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 92,
+          "dense_distance": 0.22347939014434814,
+          "rrf_score": 0.028205128205128206,
+          "reranker_score": 4.259991645812988
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.2372429370880127,
+          "rrf_score": 0.029211087420042643,
+          "reranker_score": 3.6424617767333984
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 95,
+          "dense_distance": 0.2327948808670044,
+          "rrf_score": 0.031054405392392875,
+          "reranker_score": 3.5062663555145264
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 93,
+          "dense_distance": 0.2832105755805969,
+          "rrf_score": 0.020018016214593135,
+          "reranker_score": 3.3981361389160156
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 69,
+          "dense_distance": 0.2605355978012085,
+          "rrf_score": 0.024891774891774892,
+          "reranker_score": 3.1592295169830322
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 64,
+          "dense_distance": 0.2831690311431885,
+          "rrf_score": 0.026041666666666664,
+          "reranker_score": 3.0475962162017822
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 94,
+          "dense_distance": 0.2535353899002075,
+          "rrf_score": 0.027799227799227798,
+          "reranker_score": 2.7290568351745605
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 66,
+          "dense_distance": 0.18965518474578857,
+          "rrf_score": 0.031099324975891997,
+          "reranker_score": 2.388397693634033
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 53,
+          "dense_distance": 0.26217788457870483,
+          "rrf_score": 0.02393162393162393,
+          "reranker_score": 2.3679161071777344
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 67,
+          "dense_distance": 0.21982359886169434,
+          "rrf_score": 0.028958333333333336,
+          "reranker_score": 2.243941307067871
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 46,
+          "dense_distance": 0.23320657014846802,
+          "rrf_score": 0.029857397504456328,
+          "reranker_score": 2.220271587371826
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": 0.2601320147514343,
+          "rrf_score": 0.02268170426065163,
+          "reranker_score": 2.1596596240997314
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 73,
+          "dense_distance": null,
+          "rrf_score": 0.0136986301369863,
+          "reranker_score": 2.0609734058380127
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 14,
+    "question": "How should an organization evaluate the results of its information security risk analysis?",
+    "response": {
+      "question": "How should an organization evaluate the results of its information security risk analysis?",
+      "answer": "The organization should evaluate the results of its information security risk analysis by comparing those results with the risk criteria that it has established in 6.1.2 a) (i.e., the risk‑acceptance criteria and the criteria for performing risk assessments).",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 92,
+          "dense_distance": 0.2010698914527893,
+          "rrf_score": 0.030090497737556562,
+          "reranker_score": 7.671669006347656
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 65,
+          "dense_distance": 0.18790006637573242,
+          "rrf_score": 0.03128054740957967,
+          "reranker_score": 6.80217170715332
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 95,
+          "dense_distance": 0.1731894612312317,
+          "rrf_score": 0.03278688524590164,
+          "reranker_score": 6.264150619506836
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 69,
+          "dense_distance": 0.22111189365386963,
+          "rrf_score": 0.030090497737556562,
+          "reranker_score": 6.207608222961426
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 68,
+          "dense_distance": 0.2006276249885559,
+          "rrf_score": 0.02844551282051282,
+          "reranker_score": 5.874504089355469
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 67,
+          "dense_distance": 0.2156984806060791,
+          "rrf_score": 0.031024531024531024,
+          "reranker_score": 5.37985372543335
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 94,
+          "dense_distance": 0.23641878366470337,
+          "rrf_score": 0.029513888888888888,
+          "reranker_score": 5.365521430969238
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 93,
+          "dense_distance": 0.23414736986160278,
+          "rrf_score": 0.03021353930031804,
+          "reranker_score": 4.956303596496582
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 66,
+          "dense_distance": 0.18945103883743286,
+          "rrf_score": 0.029571646010002173,
+          "reranker_score": 4.376702308654785
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 51,
+          "dense_distance": null,
+          "rrf_score": 0.012658227848101266,
+          "reranker_score": 3.5503733158111572
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 73,
+          "dense_distance": 0.265292227268219,
+          "rrf_score": 0.026875901875901876,
+          "reranker_score": 3.49857759475708
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": 0.270569384098053,
+          "rrf_score": 0.025978407557354925,
+          "reranker_score": 3.4155733585357666
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.2870907783508301,
+          "rrf_score": 0.011904761904761904,
+          "reranker_score": 3.2109529972076416
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 64,
+          "dense_distance": 0.28352081775665283,
+          "rrf_score": 0.027583600982429624,
+          "reranker_score": 2.956404209136963
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 124,
+          "dense_distance": 0.26436305046081543,
+          "rrf_score": 0.013157894736842105,
+          "reranker_score": 2.893291711807251
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 15,
+    "question": "What must an organization do when selecting information security risk treatment options?",
+    "response": {
+      "question": "What must an organization do when selecting information security risk treatment options?",
+      "answer": "The organization must define and apply a risk‑treatment process that includes **selecting appropriate information security risk treatment options based on the results of the risk assessment**.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 69,
+          "dense_distance": 0.10805684328079224,
+          "rrf_score": 0.03278688524590164,
+          "reranker_score": 8.651054382324219
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 93,
+          "dense_distance": 0.16912031173706055,
+          "rrf_score": 0.03225806451612903,
+          "reranker_score": 6.139350891113281
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 73,
+          "dense_distance": 0.1901456117630005,
+          "rrf_score": 0.031746031746031744,
+          "reranker_score": 5.186439514160156
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 92,
+          "dense_distance": 0.2327166199684143,
+          "rrf_score": 0.028577260665441927,
+          "reranker_score": 4.260101318359375
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 68,
+          "dense_distance": 0.1969965100288391,
+          "rrf_score": 0.030309988518943745,
+          "reranker_score": 4.136805057525635
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 65,
+          "dense_distance": 0.2064051628112793,
+          "rrf_score": 0.02964426877470356,
+          "reranker_score": 3.7071919441223145
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.223505437374115,
+          "rrf_score": 0.024606872451951076,
+          "reranker_score": 3.541494369506836
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 46,
+          "dense_distance": 0.244762122631073,
+          "rrf_score": 0.027222222222222224,
+          "reranker_score": 3.209869146347046
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": 0.29499679803848267,
+          "rrf_score": 0.025,
+          "reranker_score": 2.848402500152588
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 64,
+          "dense_distance": 0.25920867919921875,
+          "rrf_score": 0.01282051282051282,
+          "reranker_score": 1.3092200756072998
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 91,
+          "dense_distance": 0.2829325199127197,
+          "rrf_score": 0.011764705882352941,
+          "reranker_score": 1.3068269491195679
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 71,
+          "dense_distance": 0.23815011978149414,
+          "rrf_score": 0.02857142857142857,
+          "reranker_score": 0.2802991569042206
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 53,
+          "dense_distance": 0.30865567922592163,
+          "rrf_score": 0.020869565217391306,
+          "reranker_score": 0.08899077773094177
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 75,
+          "dense_distance": 0.31118232011795044,
+          "rrf_score": 0.025093353248693055,
+          "reranker_score": 0.0071934908628463745
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 82,
+          "dense_distance": 0.3077099323272705,
+          "rrf_score": 0.023799640237996404,
+          "reranker_score": -0.18887582421302795
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 16,
+    "question": "Can an organization design its own information security controls instead of selecting them from Annex A?",
+    "response": {
+      "question": "Can an organization design its own information security controls instead of selecting them from Annex A?",
+      "answer": "Yes. The standard explicitly allows an organization to design its own controls or to select them from any source, not just Annex A.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 71,
+          "dense_distance": 0.2006874680519104,
+          "rrf_score": 0.03252247488101534,
+          "reranker_score": 0.8584959506988525
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 69,
+          "dense_distance": null,
+          "rrf_score": 0.01639344262295082,
+          "reranker_score": 0.5136359333992004
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 70,
+          "dense_distance": 0.23546147346496582,
+          "rrf_score": 0.03200204813108039,
+          "reranker_score": 0.060034628957509995
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 42,
+          "dense_distance": 0.28804290294647217,
+          "rrf_score": 0.02668564312399929,
+          "reranker_score": -0.07558682560920715
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 113,
+          "dense_distance": 0.2567290663719177,
+          "rrf_score": 0.029957522915269395,
+          "reranker_score": -0.48935359716415405
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 111,
+          "dense_distance": 0.2844114899635315,
+          "rrf_score": 0.014285714285714285,
+          "reranker_score": -0.7331241369247437
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 130,
+          "dense_distance": 0.2736893892288208,
+          "rrf_score": 0.026041666666666664,
+          "reranker_score": -1.0026330947875977
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 41,
+          "dense_distance": 0.3084028959274292,
+          "rrf_score": 0.02662057044079516,
+          "reranker_score": -1.0326552391052246
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 72,
+          "dense_distance": 0.31242233514785767,
+          "rrf_score": 0.026041666666666664,
+          "reranker_score": -1.2112929821014404
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 115,
+          "dense_distance": 0.3215802311897278,
+          "rrf_score": 0.020915032679738564,
+          "reranker_score": -1.4032375812530518
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 110,
+          "dense_distance": 0.2886255383491516,
+          "rrf_score": 0.023137254901960787,
+          "reranker_score": -1.5717800855636597
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 29,
+          "dense_distance": 0.2904449701309204,
+          "rrf_score": 0.027912386121341344,
+          "reranker_score": -1.682242751121521
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 109,
+          "dense_distance": 0.28204309940338135,
+          "rrf_score": 0.014705882352941176,
+          "reranker_score": -1.8820737600326538
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 91,
+          "dense_distance": 0.2752194404602051,
+          "rrf_score": 0.015384615384615385,
+          "reranker_score": -2.3316755294799805
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 88,
+          "dense_distance": 0.2908358573913574,
+          "rrf_score": 0.023458810692853244,
+          "reranker_score": -2.8073601722717285
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 17,
+    "question": "What approvals must an organization obtain before finalizing its information security risk treatment process?",
+    "response": {
+      "question": "What approvals must an organization obtain before finalizing its information security risk treatment process?",
+      "answer": "The organization must obtain the **approval of the risk owners** for the information security risk treatment plan and their **acceptance of the residual information security risks** before finalising the process.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 73,
+          "dense_distance": 0.1628524661064148,
+          "rrf_score": 0.03252247488101534,
+          "reranker_score": 6.325570106506348
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 69,
+          "dense_distance": 0.161582350730896,
+          "rrf_score": 0.03252247488101534,
+          "reranker_score": 4.439835548400879
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 93,
+          "dense_distance": 0.19555485248565674,
+          "rrf_score": 0.03125,
+          "reranker_score": 3.0302791595458984
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 68,
+          "dense_distance": 0.19639194011688232,
+          "rrf_score": 0.03125763125763126,
+          "reranker_score": 2.5520901679992676
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 65,
+          "dense_distance": 0.17223131656646729,
+          "rrf_score": 0.03125763125763126,
+          "reranker_score": 2.4972028732299805
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 92,
+          "dense_distance": 0.24194705486297607,
+          "rrf_score": 0.02690501986276634,
+          "reranker_score": 1.5076098442077637
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 46,
+          "dense_distance": 0.22741484642028809,
+          "rrf_score": 0.02803921568627451,
+          "reranker_score": 0.9306962490081787
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": 0.2754783630371094,
+          "rrf_score": 0.02546333601933924,
+          "reranker_score": 0.23156458139419556
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 63,
+          "dense_distance": 0.26191937923431396,
+          "rrf_score": 0.023234323432343235,
+          "reranker_score": -0.6176061034202576
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 127,
+          "dense_distance": 0.26965802907943726,
+          "rrf_score": 0.012345679012345678,
+          "reranker_score": -1.3094971179962158
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 72,
+          "dense_distance": 0.23505085706710815,
+          "rrf_score": 0.029418126757516764,
+          "reranker_score": -1.3363229036331177
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 66,
+          "dense_distance": 0.21619820594787598,
+          "rrf_score": 0.02964426877470356,
+          "reranker_score": -1.390133261680603
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 64,
+          "dense_distance": 0.2805628180503845,
+          "rrf_score": 0.021202990737640887,
+          "reranker_score": -1.7454924583435059
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 71,
+          "dense_distance": 0.24619507789611816,
+          "rrf_score": 0.027783137179239824,
+          "reranker_score": -1.860208511352539
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 22,
+          "dense_distance": 0.29342150688171387,
+          "rrf_score": 0.024386724386724387,
+          "reranker_score": -2.3311610221862793
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 18,
+    "question": "What documented information must an organization retain after performing risk assessments and risk treatment?",
+    "response": {
+      "question": "What documented information must an organization retain after performing risk assessments and risk treatment?",
+      "answer": "The organization must keep documented information that covers:\n\n1. **Risk assessment** –  \n   * The process used for the assessment.  \n   * The results of the assessment (e.g., identified risks, risk levels, and any risk acceptance criteria).\n\n2. **Risk treatment** –  \n   * The treatment process, including the treatment plan and the controls selected.  \n   * The results of the treatment (e.g., residual risk levels, approvals from risk owners, and acceptance of residual risks).",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 73,
+          "dense_distance": 0.2221735715866089,
+          "rrf_score": 0.031746031746031744,
+          "reranker_score": 7.315550804138184
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 68,
+          "dense_distance": 0.1735309362411499,
+          "rrf_score": 0.03177805800756621,
+          "reranker_score": 7.252151966094971
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 92,
+          "dense_distance": 0.2288571000099182,
+          "rrf_score": 0.03125,
+          "reranker_score": 7.077070713043213
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 93,
+          "dense_distance": 0.194782555103302,
+          "rrf_score": 0.03225806451612903,
+          "reranker_score": 6.899357318878174
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 69,
+          "dense_distance": 0.25548768043518066,
+          "rrf_score": 0.030303030303030304,
+          "reranker_score": 2.851616144180298
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 65,
+          "dense_distance": 0.2519269585609436,
+          "rrf_score": 0.03177805800756621,
+          "reranker_score": 2.4455652236938477
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 75,
+          "dense_distance": 0.2792074680328369,
+          "rrf_score": 0.02819138376017471,
+          "reranker_score": 2.420436143875122
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 88,
+          "dense_distance": 0.2930755615234375,
+          "rrf_score": 0.024393871783430016,
+          "reranker_score": 1.4409725666046143
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 74,
+          "dense_distance": null,
+          "rrf_score": 0.013888888888888888,
+          "reranker_score": -0.16086749732494354
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 83,
+          "dense_distance": 0.2603222727775574,
+          "rrf_score": 0.027051561365286855,
+          "reranker_score": -0.4580787718296051
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 86,
+          "dense_distance": 0.28055042028427124,
+          "rrf_score": 0.024696969696969696,
+          "reranker_score": -0.5438182353973389
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 46,
+          "dense_distance": 0.26759153604507446,
+          "rrf_score": 0.026785714285714288,
+          "reranker_score": -0.8141040205955505
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 14,
+          "dense_distance": 0.2662389874458313,
+          "rrf_score": 0.02919863597612958,
+          "reranker_score": -1.7218096256256104
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 95,
+          "dense_distance": 0.2964724898338318,
+          "rrf_score": 0.022657450076804916,
+          "reranker_score": -1.867337942123413
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 80,
+          "dense_distance": 0.28411561250686646,
+          "rrf_score": 0.024652147610405323,
+          "reranker_score": -2.1852164268493652
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 19,
+    "question": "How should an organization control planned and unintended changes that affect its ISMS?",
+    "response": {
+      "question": "How should an organization control planned and unintended changes that affect its ISMS?",
+      "answer": "The organization must **control all planned changes** to its ISMS and **review the consequences of any unintended changes**, taking action to mitigate any adverse effects as necessary. It should also ensure that any externally provided processes, products or services that are relevant to the ISMS are controlled.",
+      "sources": [
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 91,
+          "dense_distance": 0.16691231727600098,
+          "rrf_score": 0.03278688524590164,
+          "reranker_score": 5.900454521179199
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 77,
+          "dense_distance": 0.21419858932495117,
+          "rrf_score": 0.0315136476426799,
+          "reranker_score": 0.266667902469635
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 109,
+          "dense_distance": 0.31277894973754883,
+          "rrf_score": 0.02578981302385558,
+          "reranker_score": -1.3362138271331787
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 130,
+          "dense_distance": 0.2852286100387573,
+          "rrf_score": 0.029571646010002173,
+          "reranker_score": -1.5367515087127686
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 90,
+          "dense_distance": 0.31546443700790405,
+          "rrf_score": 0.02375,
+          "reranker_score": -1.9001489877700806
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 126,
+          "dense_distance": 0.3180467486381531,
+          "rrf_score": 0.025726010101010104,
+          "reranker_score": -4.200478553771973
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 51,
+          "dense_distance": 0.2870648503303528,
+          "rrf_score": 0.02928692699490662,
+          "reranker_score": -4.406836986541748
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 92,
+          "dense_distance": 0.31841129064559937,
+          "rrf_score": 0.021904761904761906,
+          "reranker_score": -4.693151473999023
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 111,
+          "dense_distance": 0.28983163833618164,
+          "rrf_score": 0.012658227848101266,
+          "reranker_score": -4.984174728393555
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 39,
+          "dense_distance": 0.2577669024467468,
+          "rrf_score": 0.02578981302385558,
+          "reranker_score": -5.464756488800049
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 122,
+          "dense_distance": 0.2674573063850403,
+          "rrf_score": 0.014492753623188406,
+          "reranker_score": -5.489396095275879
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 164,
+          "dense_distance": 0.29497772455215454,
+          "rrf_score": 0.024250440917107582,
+          "reranker_score": -6.095981597900391
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 113,
+          "dense_distance": 0.31081318855285645,
+          "rrf_score": 0.021858576206402296,
+          "reranker_score": -6.1748762130737305
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 99,
+          "dense_distance": 0.26535743474960327,
+          "rrf_score": 0.029411764705882353,
+          "reranker_score": -6.751297950744629
+        },
+        {
+          "filename": "iso27001.pdf",
+          "chunk_index": 124,
+          "dense_distance": 0.30264514684677124,
+          "rrf_score": 0.011494252873563218,
+          "reranker_score": -6.884384632110596
+        }
+      ]
+    }
+  },
+  {
+    "test_number": 20,
+    "question": "What must an organization do with externally provided processes, products or services relevant to its ISMS?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 21,
+    "question": "What information security processes and controls should an organization monitor and measure?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 22,
+    "question": "What is the purpose of conducting internal audits under ISO 27001?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 23,
+    "question": "What factors should an organization consider when establishing its internal audit programme?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 24,
+    "question": "What topics must top management consider during an ISMS management review?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 25,
+    "question": "What should be included in the results of a management review?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 26,
+    "question": "Explain the relationship between risk assessment, risk treatment, the Statement of Applicability and the risk treatment plan.",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 27,
+    "question": "If an organization identifies a new information security risk after a significant organizational change, what does the standard require it to do?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 28,
+    "question": "If a necessary information security control is not listed in Annex A, can the organization still include it in its ISMS? Explain based on the standard.",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 29,
+    "question": "Does ISO/IEC 27001:2022 specify that information security risk assessments must be conducted every six months? Explain what the standard actually says.",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 30,
+    "question": "Does ISO/IEC 27001:2022 prescribe a fixed number of internal audits that an organization must conduct each year?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query"
+  },
+  {
+    "test_number": 21,
+    "question": "What information security processes and controls should an organization monitor and measure?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 22,
+    "question": "What is the purpose of conducting internal audits under ISO 27001?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 23,
+    "question": "What factors should an organization consider when establishing its internal audit programme?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 24,
+    "question": "What topics must top management consider during an ISMS management review?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 25,
+    "question": "What should be included in the results of a management review?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 26,
+    "question": "Explain the relationship between risk assessment, risk treatment, the Statement of Applicability and the risk treatment plan.",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 27,
+    "question": "If an organization identifies a new information security risk after a significant organizational change, what does the standard require it to do?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 28,
+    "question": "If a necessary information security control is not listed in Annex A, can the organization still include it in its ISMS? Explain based on the standard.",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 29,
+    "question": "Does ISO/IEC 27001:2022 specify that information security risk assessments must be conducted every six months? Explain what the standard actually says.",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 30,
+    "question": "Does ISO/IEC 27001:2022 prescribe a fixed number of internal audits that an organization must conduct each year?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 21,
+    "question": "What information security processes and controls should an organization monitor and measure?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 22,
+    "question": "What is the purpose of conducting internal audits under ISO 27001?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 23,
+    "question": "What factors should an organization consider when establishing its internal audit programme?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 24,
+    "question": "What topics must top management consider during an ISMS management review?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 25,
+    "question": "What should be included in the results of a management review?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 26,
+    "question": "Explain the relationship between risk assessment, risk treatment, the Statement of Applicability and the risk treatment plan.",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 27,
+    "question": "If an organization identifies a new information security risk after a significant organizational change, what does the standard require it to do?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 28,
+    "question": "If a necessary information security control is not listed in Annex A, can the organization still include it in its ISMS? Explain based on the standard.",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 29,
+    "question": "Does ISO/IEC 27001:2022 specify that information security risk assessments must be conducted every six months? Explain what the standard actually says.",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  },
+  {
+    "test_number": 30,
+    "question": "Does ISO/IEC 27001:2022 prescribe a fixed number of internal audits that an organization must conduct each year?",
+    "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/query",
+    "status": "failed"
+  }
+]
