@@ -1,0 +1,2192 @@
+[
+    {
+        "question": "What are the four main activities involved in establishing an information security management system?",
+        "answer": "The four main activities are:\n\n1. **Establishing** the information security management system (ISMS)  \n2. **Implementing** the ISMS and its processes  \n3. **Maintaining** the ISMS over time  \n4 **Continually improving** the ISMS based on ongoing assessment and changes.",
+        "contexts": [
+            "Section: 4.4 ​Information security management system\n\nThe organization shall establish, implement, maintain and continually improve an information security management system, including the processes needed and their interactions, in accordance with the requirements of this document.",
+            "Section: 0.1 General\n\nThis document has been prepared to provide requirements for establishing, implementing, maintaining and continually improving an information security management system. The adoption of an information security management system is a strategic decision for an organization",
+            "Section: 1 ​Scope\n\nThis document specifies the requirements for establishing, implementing, maintaining and continually improving an information security management system within the context of the organization. This document also includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization",
+            "Section: 0.1 General\n\n. The establishment and implementation of an organization’s information security management system is influenced by the organization’s needs and objectives, security requirements, the organizational processes used and the size and structure of the organization. All of these influencing factors are expected to change over time",
+            "Section: 5.1 ​Leadership and commitment\n\nb) ensuring the integration of the information security management system requirements into the organization’s processes; c) ensuring that the resources needed for the information security management system are available;\n\nd) communicating the importance of effective information security management and of conforming to the information security management system requirements;"
+        ],
+        "ground_truth": "The ISMS is to be established, implemented, maintained and continually improved.",
+        "source_clause": "Clause 1; Introduction 0.1",
+        "source_page": "PDF p. 7",
+        "retrieval_queries": [
+            "What are the four main activities involved in establishing an information security management system?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_57",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_40",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_48",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_41",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_59"
+        ],
+        "retrieved_metadatas": [
+            {
+                "page_end": 8,
+                "chunk_index": 57,
+                "filename": "iso27001.pdf",
+                "page_start": 8,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "4.4 ​Information security management system"
+            },
+            {
+                "page_end": 5,
+                "heading": "0.1 General",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 5,
+                "filename": "iso27001.pdf",
+                "chunk_index": 40
+            },
+            {
+                "page_start": 7,
+                "heading": "1 ​Scope",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 48,
+                "filename": "iso27001.pdf",
+                "page_end": 7
+            },
+            {
+                "heading": "0.1 General",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 41,
+                "page_end": 5,
+                "filename": "iso27001.pdf",
+                "page_start": 5
+            },
+            {
+                "chunk_index": 59,
+                "page_end": 8,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 8,
+                "heading": "5.1 ​Leadership and commitment",
+                "filename": "iso27001.pdf"
+            }
+        ],
+        "reranker_scores": [
+            2.75,
+            2.375,
+            1.375,
+            1.375,
+            1.0
+        ]
+    },
+    {
+        "question": "What does an organization need to consider when determining the scope of its ISMS?",
+        "answer": "When defining the scope of its information security management system (ISMS), an organization must take into account:\n\n1. **External and internal issues** relevant to the organization (as described in clause 4.1).  \n2. **The requirements** applicable to the ISMS (as referenced in clause 4.2).  \n3. **Interfaces and dependencies** between the organization’s own activities and those carried out by other organizations.  \n\nThe resulting scope must be recorded as documented information.",
+        "contexts": [
+            "Section: 4.3 ​Determining the scope of the information security management system\n\nThe organization shall determine the boundaries and applicability of the information security management system to establish its scope. When determining this scope, the organization shall consider:\n\na) the external and internal issues referred to in 4.1;",
+            "Section: 4.3 ​Determining the scope of the information security management system\n\nb) the requirements referred to in 4.2; c) interfaces and dependencies between activities performed by the organization, and those that are performed by other organizations. The scope shall be available as documented information.",
+            "Section: 6.1 ​Actions to address risks and opportunities\n\n6.1.1 ​General When planning for the information security management system, the organization shall consider the issues referred to in 4.1 and the requirements referred to in 4.2 and determine the risks and opportunities that need to be addressed to:\n\na) ensure the information security management system can achieve its intended outcome(s);",
+            "Section: 0.1 General\n\n. The establishment and implementation of an organization’s information security management system is influenced by the organization’s needs and objectives, security requirements, the organizational processes used and the size and structure of the organization. All of these influencing factors are expected to change over time",
+            "Section: 4.1 ​Understanding the organization and its context\n\nThe organization shall determine external and internal issues that are relevant to its purpose and that affect its ability to achieve the intended outcome(s) of its information security management system.\n\nNOTE Determining these issues refers to establishing the external and internal context of the organization considered in Clause 5.4.1 of ISO 31000:2018[5]."
+        ],
+        "ground_truth": "The organization determines the ISMS boundaries and applicability. It considers relevant external and internal issues, relevant interested-party requirements, and interfaces and dependencies between its own activities and activities performed by other organizations. The scope must be available as documented information.",
+        "source_clause": "Clause 4.3",
+        "source_page": "PDF p. 8",
+        "retrieval_queries": [
+            "What does an organization need to consider when determining the scope of its ISMS?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_55",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_56",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_66",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_41",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_53"
+        ],
+        "retrieved_metadatas": [
+            {
+                "page_end": 8,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "page_start": 8,
+                "heading": "4.3 ​Determining the scope of the information security management system",
+                "chunk_index": 55
+            },
+            {
+                "filename": "iso27001.pdf",
+                "chunk_index": 56,
+                "page_end": 8,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "4.3 ​Determining the scope of the information security management system",
+                "page_start": 8
+            },
+            {
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 9,
+                "chunk_index": 66,
+                "heading": "6.1 ​Actions to address risks and opportunities",
+                "page_start": 9
+            },
+            {
+                "page_start": 5,
+                "page_end": 5,
+                "chunk_index": 41,
+                "heading": "0.1 General",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf"
+            },
+            {
+                "page_start": 7,
+                "filename": "iso27001.pdf",
+                "chunk_index": 53,
+                "page_end": 7,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "4.1 ​Understanding the organization and its context"
+            }
+        ],
+        "reranker_scores": [
+            6.75,
+            5.6875,
+            4.5625,
+            3.9375,
+            3.875
+        ]
+    },
+    {
+        "question": "What is the purpose of information security risk assessment?",
+        "answer": "The purpose of an information‑security risk assessment is to systematically identify the risks to the confidentiality, integrity and availability of information, analyze their potential consequences and likelihood, determine the resulting risk levels, compare those levels with the organization’s risk‑acceptance criteria, and then prioritize the risks for treatment. This process ensures that risk assessments are consistent, valid and comparable, and that documented results are retained for ongoing risk management.",
+        "contexts": [
+            "Section: ​Information security risk assessment\n\n1) apply the information security risk assessment process to identify risks associated with the loss of confidentiality, integrity and availability for information within the scope of the information security management system; and\n\n2) identify the risk owners;\n\nd) analyses the information security risks:",
+            "Section: 8.2 ​Information security risk assessment\n\nThe organization shall perform information security risk assessments at planned intervals or when significant changes are proposed or occur, taking account of the criteria established in 6.1.2 a). The organization shall retain documented information of the results of the information security risk assessments.",
+            "Section: ​Information security risk assessment\n\nThe organization shall define and apply an information security risk assessment process that:\n\na) establishes and maintains information security risk criteria that include:\n\n1) the risk acceptance criteria; and\n\n2) criteria for performing information security risk assessments;\n\nb) ensures that repeated information security risk assessments produce consistent, valid and comparable results; c) identifies the information security risks:",
+            "Section: ​Information security risk assessment\n\n1) assess the potential consequences that would result if the risks identified in 6.1.2 c) 1) were to materialize; --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`---\n\n2) assess the realistic likelihood of the occurrence of the risks identified in 6.1.2 c) 1); and\n\n3) determine the levels of risk;\n\ne) evaluates the information security risks:\n\n1) compare the results of risk analysis with the risk criteria established in 6.1.2 a); and",
+            "Section: ​Information security risk assessment\n\n2) prioritize the analysed risks for risk treatment. The organization shall retain documented information about the information security risk assessment process. 6.1.3"
+        ],
+        "ground_truth": "The organization applies a defined process to identify risks to the confidentiality, integrity and availability of information within the ISMS scope and identify risk owners. It analyses potential consequences, likelihood and risk levels, then evaluates risks against its criteria and prioritizes them for treatment.",
+        "source_clause": "Clause 6.1.2",
+        "source_page": "PDF p. 10",
+        "retrieval_queries": [
+            "What is the purpose of information security risk assessment?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_69",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_97",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_68",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_70",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_71"
+        ],
+        "retrieved_metadatas": [
+            {
+                "page_end": 10,
+                "chunk_index": 69,
+                "page_start": 10,
+                "heading": "​Information security risk assessment",
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "chunk_index": 97,
+                "page_end": 14,
+                "page_start": 14,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "heading": "8.2 ​Information security risk assessment"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "heading": "​Information security risk assessment",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 10,
+                "page_end": 10,
+                "chunk_index": 68
+            },
+            {
+                "heading": "​Information security risk assessment",
+                "chunk_index": 70,
+                "filename": "iso27001.pdf",
+                "page_start": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 10
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "​Information security risk assessment",
+                "filename": "iso27001.pdf",
+                "page_end": 10,
+                "chunk_index": 71,
+                "page_start": 10
+            }
+        ],
+        "reranker_scores": [
+            3.6875,
+            3.125,
+            3.0,
+            2.625,
+            2.5625
+        ]
+    },
+    {
+        "question": "What must an organization do after identifying information security risks?",
+        "answer": "After the organization has identified information‑security risks, it must **prioritize the analysed risks for risk treatment** and **retain documented information about the risk‑assessment process**. This ensures the risks are ordered for treatment and that the assessment results are recorded.",
+        "contexts": [
+            "Section: 8.3 ​Information security risk treatment\n\nThe organization shall implement the information security risk treatment plan. The organization shall retain documented information of the results of the information security risk treatment.",
+            "Section: 8.2 ​Information security risk assessment\n\nThe organization shall perform information security risk assessments at planned intervals or when significant changes are proposed or occur, taking account of the criteria established in 6.1.2 a). The organization shall retain documented information of the results of the information security risk assessments.",
+            "Section: ​Information security risk treatment\n\nThe organization shall define and apply an information security risk treatment process to:\n\na) select appropriate information security risk treatment options, taking account of the risk assessment results;",
+            "Section: ​Information security risk assessment\n\nThe organization shall define and apply an information security risk assessment process that:\n\na) establishes and maintains information security risk criteria that include:\n\n1) the risk acceptance criteria; and\n\n2) criteria for performing information security risk assessments;\n\nb) ensures that repeated information security risk assessments produce consistent, valid and comparable results; c) identifies the information security risks:",
+            "Section: ​Information security risk assessment\n\n2) prioritize the analysed risks for risk treatment. The organization shall retain documented information about the information security risk assessment process. 6.1.3"
+        ],
+        "ground_truth": "It analyses and evaluates the identified risks, compares them with established risk criteria and prioritizes them for treatment. It then selects appropriate treatment options, determines necessary controls, prepares a risk-treatment plan, obtains risk-owner approval of the plan and acceptance of residual risks, and retains documented information about the assessment and treatment processes. It must implement the treatment plan.",
+        "source_clause": "Clauses 6.1.2, 6.1.3 and 8.3",
+        "source_page": "PDF pp. 10–11, 14",
+        "retrieval_queries": [
+            "What must an organization do after identifying information security risks?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_98",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_97",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_72",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_68",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_71"
+        ],
+        "retrieved_metadatas": [
+            {
+                "page_start": 14,
+                "filename": "iso27001.pdf",
+                "page_end": 14,
+                "chunk_index": 98,
+                "heading": "8.3 ​Information security risk treatment",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "chunk_index": 97,
+                "page_end": 14,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 14,
+                "heading": "8.2 ​Information security risk assessment"
+            },
+            {
+                "page_end": 10,
+                "chunk_index": 72,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 10,
+                "heading": "​Information security risk treatment"
+            },
+            {
+                "heading": "​Information security risk assessment",
+                "page_end": 10,
+                "filename": "iso27001.pdf",
+                "chunk_index": 68,
+                "page_start": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "chunk_index": 71,
+                "heading": "​Information security risk assessment",
+                "page_end": 10,
+                "page_start": 10
+            }
+        ],
+        "reranker_scores": [
+            3.5625,
+            3.0625,
+            2.875,
+            2.375,
+            2.125
+        ]
+    },
+    {
+        "question": "What information must be retained about information security objectives?",
+        "answer": "The organization must keep **documented information on its information‑security objectives**—i.e., retain records that describe the objectives themselves.",
+        "contexts": [
+            "Section: 6.2 ​Information security objectives and planning to achieve them\n\nThe organization shall establish information security objectives at relevant functions and levels. The information security objectives shall:\n\na) be consistent with the information security policy;\n\nb) be measurable (if practicable); c) take into account applicable information security requirements, and results from risk assessment and risk treatment;\n\nd) be monitored;\n\ne) be communicated; f) be updated as appropriate;",
+            "Section: 6.2 ​Information security objectives and planning to achieve them\n\ng) be available as documented information. The organization shall retain documented information on the information security objectives. When planning how to achieve its information security objectives, the organization shall determine:\n\nh) what will be done; i) what resources will be required; j) who will be responsible;\n\nk) when it will be completed; and l) how the results will be evaluated. 6.3",
+            "Section: Contents\b\n\n6.1.3 ​Information security risk treatment................................................................................................................4 6.2 ​Information security objectives and planning to achieve them.................................................................5 --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- 7",
+            "Section: 5.2 ​Policy\n\nTop management shall establish an information security policy that:\n\na) is appropriate to the purpose of the organization;\n\nb) includes information security objectives (see 6.2) or provides the framework for setting information security objectives; c) includes a commitment to satisfy applicable requirements related to information security;",
+            "Section: Management review inputs\n\nd) feedback on the information security performance, including trends in:\n\n1) nonconformities and corrective actions;\n\n2) monitoring and measurement results;\n\n3) audit results;\n\n4) fulfilment of information security objectives;\n\ne) feedback from interested parties; f) results of risk assessment and status of risk treatment plan;\n\ng) opportunities for continual improvement. 9.3.3"
+        ],
+        "ground_truth": "The organization must retain documented information on its information security objectives. When planning how to achieve them, it determines what will be done, what resources are required, who is responsible, when it will be completed, and how results will be evaluated.",
+        "source_clause": "Clause 6.2",
+        "source_page": "PDF p. 11",
+        "retrieval_queries": [
+            "What information must be retained about information security objectives?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_78",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_79",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_15",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_62",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_106"
+        ],
+        "retrieved_metadatas": [
+            {
+                "page_start": 11,
+                "heading": "6.2 ​Information security objectives and planning to achieve them",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "chunk_index": 78,
+                "page_end": 11
+            },
+            {
+                "filename": "iso27001.pdf",
+                "heading": "6.2 ​Information security objectives and planning to achieve them",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 11,
+                "page_end": 11,
+                "chunk_index": 79
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 3,
+                "heading": "Contents\b",
+                "page_end": 3,
+                "chunk_index": 15,
+                "filename": "iso27001.pdf"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_end": 9,
+                "page_start": 9,
+                "heading": "5.2 ​Policy",
+                "chunk_index": 62,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "page_end": 15,
+                "page_start": 15,
+                "heading": "Management review inputs",
+                "chunk_index": 106,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            }
+        ],
+        "reranker_scores": [
+            5.75,
+            5.5625,
+            2.4375,
+            2.3125,
+            1.375
+        ]
+    },
+    {
+        "question": "How frequently must an organization conduct internal audits?",
+        "answer": "The standard requires that internal audits be carried out **at planned intervals**. The exact frequency is not fixed by the standard; instead, the organization determines the audit schedule in its audit programme, taking into account the importance of the processes involved and the results of previous audits.",
+        "contexts": [
+            "Section: 9.2 ​Internal audit\n\n9.2.1 General --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- The organization shall conduct internal audits at planned intervals to provide information on whether the information security management system:\n\na) conforms to\n\n1) the organization’s own requirements for its information security management system; ﻿\b \b ﻿ 8\n\n2) the requirements of this document;\n\nb) is effectively implemented and maintained. 9.2.2",
+            "Section: Internal audit programme\n\nThe organization shall plan, establish, implement and maintain an audit programme(s), including the frequency, methods, responsibilities, planning requirements and reporting. When establishing the internal audit programme(s), the organization shall consider the importance of the processes concerned and the results of previous audits. The organization shall:\n\na) define the audit criteria and scope for each audit;",
+            "Section: Table A.1 (continued)\n\n. 5.35 Independent review of informa- tion security Control The organization’s approach to managing information security and its implementation including people, processes and technologies shall be reviewed independently at planned intervals, or when significant changes occur",
+            "Section: 9.3 ​Management review\n\n9.3.1 General Top management shall review the organization's information security management system at planned intervals to ensure its continuing suitability, adequacy and effectiveness. 9.3.2",
+            "Section: Contents\b\n\n9.2 ​Internal audit............................................................................................................................................................................................8 9.2.1 General.........................................................................................................................................................................................8 9.2.2 Internal audit"
+        ],
+        "ground_truth": "Internal audits must be conducted at planned intervals. The organization establishes the audit programme, including its frequency, and considers the importance of the processes concerned and the results of previous audits. The standard does not set a fixed annual frequency.",
+        "source_clause": "Clauses 9.2.1–9.2.2",
+        "source_page": "PDF p. 15",
+        "retrieval_queries": [
+            "How frequently must an organization conduct internal audits?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_101",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_102",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_134",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_104",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_25"
+        ],
+        "retrieved_metadatas": [
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "9.2 ​Internal audit",
+                "filename": "iso27001.pdf",
+                "page_end": 15,
+                "page_start": 14,
+                "chunk_index": 101
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 15,
+                "heading": "Internal audit programme",
+                "page_start": 15,
+                "chunk_index": 102,
+                "filename": "iso27001.pdf"
+            },
+            {
+                "chunk_index": 134,
+                "page_end": 19,
+                "page_start": 19,
+                "heading": "Table A.1 (continued)",
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "page_start": 15,
+                "chunk_index": 104,
+                "filename": "iso27001.pdf",
+                "heading": "9.3 ​Management review",
+                "page_end": 15,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "heading": "Contents\b",
+                "page_start": 3,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "chunk_index": 25,
+                "page_end": 3
+            }
+        ],
+        "reranker_scores": [
+            3.875,
+            1.0,
+            -2.875,
+            -3.0,
+            -3.25
+        ]
+    },
+    {
+        "question": "What must an internal audit determine?",
+        "answer": "An internal audit must determine whether the information‑security management system:\n\n* **Conforms to the organization’s own ISMS requirements**, and  \n* **Conforms to the requirements of the applicable standard/document**, and  \n\n* **Is effectively implemented and maintained**.",
+        "contexts": [
+            "Section: Internal audit programme\n\nThe organization shall plan, establish, implement and maintain an audit programme(s), including the frequency, methods, responsibilities, planning requirements and reporting. When establishing the internal audit programme(s), the organization shall consider the importance of the processes concerned and the results of previous audits. The organization shall:\n\na) define the audit criteria and scope for each audit;",
+            "Section: 9.2 ​Internal audit\n\n9.2.1 General --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- The organization shall conduct internal audits at planned intervals to provide information on whether the information security management system:\n\na) conforms to\n\n1) the organization’s own requirements for its information security management system; ﻿\b \b ﻿ 8\n\n2) the requirements of this document;\n\nb) is effectively implemented and maintained. 9.2.2",
+            "Section: 4.1 ​Understanding the organization and its context\n\nThe organization shall determine external and internal issues that are relevant to its purpose and that affect its ability to achieve the intended outcome(s) of its information security management system.\n\nNOTE Determining these issues refers to establishing the external and internal context of the organization considered in Clause 5.4.1 of ISO 31000:2018[5].",
+            "Section: Internal audit programme\n\nb) select auditors and conduct audits that ensure objectivity and the impartiality of the audit process; c) ensure that the results of the audits are reported to relevant management; Documented information shall be available as evidence of the implementation of the audit programme(s) and the audit results.",
+            "Section: 4.3 ​Determining the scope of the information security management system\n\nThe organization shall determine the boundaries and applicability of the information security management system to establish its scope. When determining this scope, the organization shall consider:\n\na) the external and internal issues referred to in 4.1;"
+        ],
+        "ground_truth": "Whether the ISMS conforms to the organization's own ISMS requirements and the requirements of the standard, and whether it is effectively implemented and maintained.",
+        "source_clause": "Clause 9.2.1",
+        "source_page": "PDF p. 14–15",
+        "retrieval_queries": [
+            "What must an internal audit determine?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_102",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_101",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_53",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_103",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_55"
+        ],
+        "retrieved_metadatas": [
+            {
+                "chunk_index": 102,
+                "filename": "iso27001.pdf",
+                "page_end": 15,
+                "heading": "Internal audit programme",
+                "page_start": 15,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "chunk_index": 101,
+                "heading": "9.2 ​Internal audit",
+                "page_end": 15,
+                "page_start": 14,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_end": 7,
+                "chunk_index": 53,
+                "page_start": 7,
+                "heading": "4.1 ​Understanding the organization and its context",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "heading": "Internal audit programme",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 15,
+                "chunk_index": 103,
+                "page_start": 15
+            },
+            {
+                "chunk_index": 55,
+                "page_end": 8,
+                "page_start": 8,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "4.3 ​Determining the scope of the information security management system",
+                "filename": "iso27001.pdf"
+            }
+        ],
+        "reranker_scores": [
+            2.25,
+            2.0625,
+            1.625,
+            1.125,
+            -0.3125
+        ]
+    },
+    {
+        "question": "Who is responsible for ensuring that the information security policy is established?",
+        "answer": "Top management is responsible for ensuring that the information security policy is established.",
+        "contexts": [
+            "Section: 5.1 ​Leadership and commitment\n\nTop management shall demonstrate leadership and commitment with respect to the information security management system by:\n\na) ensuring the information security policy and the information security objectives are established and are compatible with the strategic direction of the organization;",
+            "Section: 5.2 ​Policy\n\nTop management shall establish an information security policy that:\n\na) is appropriate to the purpose of the organization;\n\nb) includes information security objectives (see 6.2) or provides the framework for setting information security objectives; c) includes a commitment to satisfy applicable requirements related to information security;",
+            "Section: Organizational controls\n\n. 5.4 Management responsibilities Control Management shall require all personnel to apply information security in accordance with the established information security policy, top- ic-specific policies and procedures of the organization. 5.5 Contact with authorities Control Control The organization shall establish and maintain contact with relevant authorities",
+            "Section: 6.2 ​Information security objectives and planning to achieve them\n\nThe organization shall establish information security objectives at relevant functions and levels. The information security objectives shall:\n\na) be consistent with the information security policy;\n\nb) be measurable (if practicable); c) take into account applicable information security requirements, and results from risk assessment and risk treatment;\n\nd) be monitored;\n\ne) be communicated; f) be updated as appropriate;",
+            "Section: Organizational controls\n\nControl 5.1 Policies for information secu- rity Control Information security policy and topic-specific policies shall be de- fined, approved by management, published, communicated to and acknowledged by relevant personnel and relevant interested parties, and reviewed at planned intervals and if significant changes occur"
+        ],
+        "ground_truth": "Top management shall establish the information security policy.",
+        "source_clause": "Clause 5.2",
+        "source_page": "PDF p. 9",
+        "retrieval_queries": [
+            "Who is responsible for ensuring that the information security policy is established?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_58",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_62",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_116",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_78",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_114"
+        ],
+        "retrieved_metadatas": [
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "heading": "5.1 ​Leadership and commitment",
+                "page_end": 8,
+                "page_start": 8,
+                "chunk_index": 58
+            },
+            {
+                "chunk_index": 62,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 9,
+                "heading": "5.2 ​Policy",
+                "page_end": 9
+            },
+            {
+                "filename": "iso27001.pdf",
+                "chunk_index": 116,
+                "page_end": 17,
+                "heading": "Organizational controls",
+                "page_start": 17,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "page_end": 11,
+                "page_start": 11,
+                "heading": "6.2 ​Information security objectives and planning to achieve them",
+                "chunk_index": 78
+            },
+            {
+                "heading": "Organizational controls",
+                "page_start": 17,
+                "page_end": 17,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "chunk_index": 114
+            }
+        ],
+        "reranker_scores": [
+            3.9375,
+            3.5625,
+            1.8125,
+            1.125,
+            0.375
+        ]
+    },
+    {
+        "question": "What must an organization do when a nonconformity occurs?",
+        "answer": "When a nonconformity occurs, the organization must:\n\n1. **React to it** –  \n   a. Take action to control and correct the nonconformity.  \n   b. Deal with its consequences.\n\n2. **Evaluate whether action is needed to eliminate its causes** –  \n   a. Review the nonconformity.  \n   b. Determine the causes.  \n   c. Determine if similar nonconformities exist or could occur.\n\n3. **Implement any necessary actions** –  \n   a. Apply corrective actions appropriate to the effects of the nonconformity.  \n   b. Make changes to the information‑security management system, if required.\n\n4. **Review the effectiveness of the corrective action**.\n\n5. **Document the process** – keep documented information as evidence of:  \n   a. The nature of the nonconformity and any actions taken.  \n   b. The results of the corrective action.",
+        "contexts": [
+            "Section: 10.2 ​Nonconformity and corrective action\n\nWhen a nonconformity occurs, the organization shall:\n\na) react to the nonconformity, and as applicable:\n\n1) take action to control and correct it;\n\n2) deal with the consequences;\n\nb) evaluate the need for action to eliminate the causes of nonconformity, in order that it does not recur or occur elsewhere, by:\n\n1) reviewing the nonconformity;\n\n2) determining the causes of the nonconformity; and",
+            "Section: 10.2 ​Nonconformity and corrective action\n\ne) make changes to the information security management system, if necessary. Corrective actions shall be appropriate to the effects of the nonconformities encountered. Documented information shall be available as evidence of: f) the nature of the nonconformities and any subsequent actions taken,\n\ng) the results of any corrective action. ﻿\b \b ﻿ 10",
+            "Section: 10.2 ​Nonconformity and corrective action\n\n3) determining if similar nonconformities exist, or could potentially occur; c) implement any action needed;\n\nd) review the effectiveness of any corrective action taken; and",
+            "Section: Contents\b\n\n10.2 ​Nonconformity and corrective action.............................................................................................................................10 Annex A (normative) Information security controls reference...........................................................................................11",
+            "Section: 8.1 ​Operational planning and control\n\n. 7 The organization shall control planned changes and review the consequences of unintended changes, taking action to mitigate any adverse effects, as necessary. The organization shall ensure that externally provided processes, products or services that are relevant to the information security management system are controlled."
+        ],
+        "ground_truth": "It must react by controlling and correcting the nonconformity and dealing with its consequences. It evaluates the need to eliminate the causes by reviewing the nonconformity, determining its causes and checking whether similar nonconformities exist or could occur. It implements necessary action, reviews corrective-action effectiveness, changes the ISMS if necessary, and retains documented evidence of the nonconformity, actions and results.",
+        "source_clause": "Clause 10.2",
+        "source_page": "PDF p. 16",
+        "retrieval_queries": [
+            "What must an organization do when a nonconformity occurs?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_109",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_111",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_110",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_31",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_96"
+        ],
+        "retrieved_metadatas": [
+            {
+                "page_end": 16,
+                "chunk_index": 109,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 16,
+                "filename": "iso27001.pdf",
+                "heading": "10.2 ​Nonconformity and corrective action"
+            },
+            {
+                "page_start": 16,
+                "page_end": 16,
+                "heading": "10.2 ​Nonconformity and corrective action",
+                "chunk_index": 111,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "page_start": 16,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "heading": "10.2 ​Nonconformity and corrective action",
+                "page_end": 16,
+                "chunk_index": 110
+            },
+            {
+                "chunk_index": 31,
+                "page_end": 3,
+                "filename": "iso27001.pdf",
+                "heading": "Contents\b",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 3
+            },
+            {
+                "filename": "iso27001.pdf",
+                "chunk_index": 96,
+                "heading": "8.1 ​Operational planning and control",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 13,
+                "page_end": 14
+            }
+        ],
+        "reranker_scores": [
+            5.625,
+            2.75,
+            2.3125,
+            -0.6875,
+            -1.9375
+        ]
+    },
+    {
+        "question": "What should an organization consider when selecting information security risk treatment options?",
+        "answer": "When choosing information‑security risk‑treatment options, the organization must take the results of its risk assessment into account.",
+        "contexts": [
+            "Section: ​Information security risk treatment\n\nThe organization shall define and apply an information security risk treatment process to:\n\na) select appropriate information security risk treatment options, taking account of the risk assessment results;",
+            "Section: ​Information security risk treatment\n\nb) determine all controls that are necessary to implement the information security risk treatment option(s) chosen;\n\nNOTE 1 Organizations can design controls as required, or identify them from any source. c) compare the controls determined in 6.1.3 b) above with those in Annex A and verify that no necessary controls have been omitted;",
+            "Section: ​Information security risk treatment\n\ne) formulate an information security risk treatment plan; and f) obtain risk owners’ approval of the information security risk treatment plan and acceptance of the residual information security risks. The organization shall retain documented information about the information security risk treatment process.",
+            "Section: 8.3 ​Information security risk treatment\n\nThe organization shall implement the information security risk treatment plan. The organization shall retain documented information of the results of the information security risk treatment.",
+            "Section: ​Information security risk assessment\n\n2) prioritize the analysed risks for risk treatment. The organization shall retain documented information about the information security risk assessment process. 6.1.3"
+        ],
+        "ground_truth": "It must take account of the results of the information security risk assessment when selecting appropriate risk-treatment options.",
+        "source_clause": "Clause 6.1.3(a)",
+        "source_page": "PDF p. 10",
+        "retrieval_queries": [
+            "What should an organization consider when selecting information security risk treatment options?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_72",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_73",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_76",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_98",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_71"
+        ],
+        "retrieved_metadatas": [
+            {
+                "heading": "​Information security risk treatment",
+                "filename": "iso27001.pdf",
+                "page_end": 10,
+                "chunk_index": 72,
+                "page_start": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "​Information security risk treatment",
+                "chunk_index": 73,
+                "page_start": 10,
+                "filename": "iso27001.pdf",
+                "page_end": 10
+            },
+            {
+                "page_start": 11,
+                "filename": "iso27001.pdf",
+                "page_end": 11,
+                "heading": "​Information security risk treatment",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 76
+            },
+            {
+                "chunk_index": 98,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 14,
+                "page_end": 14,
+                "filename": "iso27001.pdf",
+                "heading": "8.3 ​Information security risk treatment"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "page_start": 10,
+                "chunk_index": 71,
+                "page_end": 10,
+                "heading": "​Information security risk assessment"
+            }
+        ],
+        "reranker_scores": [
+            6.625,
+            4.4375,
+            3.875,
+            3.8125,
+            3.25
+        ]
+    },
+    {
+        "question": "Explain the relationship between risk assessment, risk treatment, and the Statement of Applicability.",
+        "answer": "**Risk assessment** – The organization analyses its information‑security risks and then **prioritises** those risks for treatment (Context 2). The assessment results are recorded as documented information.\n\n**Risk treatment** – Using the results of the risk assessment, the organization **selects appropriate risk‑treatment options** (e.g., controls) to address the identified risks (Context 4).\n\n**Statement of Applicability (SoA)** – After the treatment options have been chosen, the organization **produces a Statement of Applicability** that lists the required controls, explains why each control is included, indicates whether each control has been implemented, and provides justification for any Annex A controls that are excluded (Context 1).\n\n**Relationship** – The risk assessment feeds the risk‑treatment process by supplying the prioritized risks. The risk‑treatment process determines which controls will be applied. The SoA then documents those selected controls, their justification, implementation status, and any justified exclusions, thereby linking the assessment and treatment activities into a single, auditable record.",
+        "contexts": [
+            "Section: ​Information security risk treatment\n\nd) produce a Statement of Applicability that contains: — the necessary controls (see 6.1.3 b) and c)); ﻿\b \b ﻿ 4 — justification for their inclusion; — whether the necessary controls are implemented or not; and — the justification for excluding any of the Annex A controls.",
+            "Section: ​Information security risk assessment\n\n2) prioritize the analysed risks for risk treatment. The organization shall retain documented information about the information security risk assessment process. 6.1.3",
+            "Section: Contents\b\n\n. 7 8.2 ​Information security risk assessment............................................................................................................................... 8 8.3 ​Information security risk treatment..................................................................................................................................",
+            "Section: ​Information security risk treatment\n\nThe organization shall define and apply an information security risk treatment process to:\n\na) select appropriate information security risk treatment options, taking account of the risk assessment results;",
+            "Section: 4.3 ​Determining the scope of the information security management system\n\nThe organization shall determine the boundaries and applicability of the information security management system to establish its scope. When determining this scope, the organization shall consider:\n\na) the external and internal issues referred to in 4.1;"
+        ],
+        "ground_truth": "Risk assessment identifies, analyses and evaluates information security risks and prioritizes them for treatment. Risk treatment selects options and determines the controls needed to implement them, checks those controls against Annex A, and produces a treatment plan. The Statement of Applicability lists necessary controls, justifies their inclusion, states whether they are implemented, and justifies exclusion of Annex A controls.",
+        "source_clause": "Clauses 6.1.2–6.1.3",
+        "source_page": "PDF pp. 10–11",
+        "retrieval_queries": [
+            "Explain the relationship between risk assessment, risk treatment, and the Statement of Applicability."
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_75",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_71",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_23",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_72",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_55"
+        ],
+        "retrieved_metadatas": [
+            {
+                "heading": "​Information security risk treatment",
+                "page_end": 11,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 75,
+                "page_start": 10
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 71,
+                "page_start": 10,
+                "filename": "iso27001.pdf",
+                "heading": "​Information security risk assessment",
+                "page_end": 10
+            },
+            {
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 3,
+                "heading": "Contents\b",
+                "chunk_index": 23,
+                "page_start": 3
+            },
+            {
+                "chunk_index": 72,
+                "heading": "​Information security risk treatment",
+                "page_start": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 10,
+                "filename": "iso27001.pdf"
+            },
+            {
+                "chunk_index": 55,
+                "heading": "4.3 ​Determining the scope of the information security management system",
+                "page_start": 8,
+                "page_end": 8,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf"
+            }
+        ],
+        "reranker_scores": [
+            4.0,
+            1.25,
+            0.875,
+            0.5625,
+            -1.0
+        ]
+    },
+    {
+        "question": "How does an organization determine which Annex A controls are necessary?",
+        "answer": "An organization first identifies **all controls needed to implement the information‑security risk‑treatment options it has chosen** (the “necessary controls” in clause 6.1.3 b).  \nIt then **compares that list with the controls listed in Annex A** to verify that no required control has been missed (clause 6.1.3 c).  \nThe result of this comparison, together with any additional controls the organization designs or selects from other sources, is recorded in the **Statement of Applicability**, which includes the justification for each control’s inclusion (or exclusion).  \n\nThus, the determination process is:\n\n1. Identify the controls required for the chosen risk‑treatment options.  \n2. Cross‑check those controls against Annex A to ensure completeness.  \n3. Document the necessary controls and their justification (and any exclusions) in the Statement of Applicability.",
+        "contexts": [
+            "Section: ​Information security risk treatment\n\nb) determine all controls that are necessary to implement the information security risk treatment option(s) chosen;\n\nNOTE 1 Organizations can design controls as required, or identify them from any source. c) compare the controls determined in 6.1.3 b) above with those in Annex A and verify that no necessary controls have been omitted;",
+            "Section: ​Information security risk treatment\n\nNOTE 2 Annex A contains a list of possible information security controls. Users of this document are directed to Annex A to ensure that no necessary information security controls are overlooked.\n\nNOTE 3 The information security controls listed in Annex A are not exhaustive and additional information security controls can be included if needed.",
+            "Section: ​Information security risk treatment\n\nd) produce a Statement of Applicability that contains: — the necessary controls (see 6.1.3 b) and c)); ﻿\b \b ﻿ 4 — justification for their inclusion; — whether the necessary controls are implemented or not; and — the justification for excluding any of the Annex A controls.",
+            "Section: ​Control of documented information\n\ne) control of changes (e.g. version control); and f) retention and disposition. Documented information of external origin, determined by the organization to be necessary for the planning and operation of the information security management system, shall be identified as appropriate, and controlled.",
+            "Section: Contents\b\n\n10.2 ​Nonconformity and corrective action.............................................................................................................................10 Annex A (normative) Information security controls reference...........................................................................................11"
+        ],
+        "ground_truth": "It first determines all controls necessary to implement its chosen risk-treatment options. It then compares those controls with Annex A to verify that no necessary controls have been omitted. Annex A is not exhaustive, so additional controls may be included if needed. The necessary controls and justifications are recorded in the Statement of Applicability.",
+        "source_clause": "Clause 6.1.3(b)–(d)",
+        "source_page": "PDF pp. 10–11",
+        "retrieval_queries": [
+            "How does an organization determine which Annex A controls are necessary?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_73",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_74",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_75",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_92",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_31"
+        ],
+        "retrieved_metadatas": [
+            {
+                "filename": "iso27001.pdf",
+                "page_end": 10,
+                "page_start": 10,
+                "heading": "​Information security risk treatment",
+                "chunk_index": 73,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "chunk_index": 74,
+                "page_start": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 10,
+                "filename": "iso27001.pdf",
+                "heading": "​Information security risk treatment"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 75,
+                "page_end": 11,
+                "filename": "iso27001.pdf",
+                "page_start": 10,
+                "heading": "​Information security risk treatment"
+            },
+            {
+                "heading": "​Control of documented information",
+                "page_end": 13,
+                "filename": "iso27001.pdf",
+                "page_start": 13,
+                "chunk_index": 92,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "chunk_index": 31,
+                "heading": "Contents\b",
+                "page_end": 3,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 3
+            }
+        ],
+        "reranker_scores": [
+            4.4375,
+            4.125,
+            2.9375,
+            0.0,
+            -1.3125
+        ]
+    },
+    {
+        "question": "What is the difference between correcting a nonconformity and addressing its consequences?",
+        "answer": "Correcting a nonconformity means taking action to **control and fix the problem itself** (i.e., eliminate or remediate the deviation).  \nDealing with its consequences means **handling the effects or fallout** that the nonconformity has already caused.  \n\nSo, correction targets the root issue, while addressing consequences manages the impact that issue has produced.",
+        "contexts": [
+            "Section: 10.2 ​Nonconformity and corrective action\n\nWhen a nonconformity occurs, the organization shall:\n\na) react to the nonconformity, and as applicable:\n\n1) take action to control and correct it;\n\n2) deal with the consequences;\n\nb) evaluate the need for action to eliminate the causes of nonconformity, in order that it does not recur or occur elsewhere, by:\n\n1) reviewing the nonconformity;\n\n2) determining the causes of the nonconformity; and",
+            "Section: 10.2 ​Nonconformity and corrective action\n\ne) make changes to the information security management system, if necessary. Corrective actions shall be appropriate to the effects of the nonconformities encountered. Documented information shall be available as evidence of: f) the nature of the nonconformities and any subsequent actions taken,\n\ng) the results of any corrective action. ﻿\b \b ﻿ 10",
+            "Section: 10.2 ​Nonconformity and corrective action\n\n3) determining if similar nonconformities exist, or could potentially occur; c) implement any action needed;\n\nd) review the effectiveness of any corrective action taken; and",
+            "Section: Contents\b\n\n10.2 ​Nonconformity and corrective action.............................................................................................................................10 Annex A (normative) Information security controls reference...........................................................................................11",
+            "Section: Contents\b\n\n. 9 10 ​Improvement.........................................................................................................................................................................................................10 10.1 ​Continual improvement...............................................................................................................................................................10 10.2 ​Nonconformity and corrective"
+        ],
+        "ground_truth": "Correcting a nonconformity means taking action to control and fix the nonconformity itself. Dealing with its consequences means addressing the effects resulting from that nonconformity.",
+        "source_clause": "Clause 10.2(a)",
+        "source_page": "PDF p. 16",
+        "retrieval_queries": [
+            "What is the difference between correcting a nonconformity and addressing its consequences?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_109",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_111",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_110",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_31",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_30"
+        ],
+        "retrieved_metadatas": [
+            {
+                "page_start": 16,
+                "heading": "10.2 ​Nonconformity and corrective action",
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 109,
+                "page_end": 16
+            },
+            {
+                "page_start": 16,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 16,
+                "heading": "10.2 ​Nonconformity and corrective action",
+                "chunk_index": 111
+            },
+            {
+                "page_end": 16,
+                "heading": "10.2 ​Nonconformity and corrective action",
+                "chunk_index": 110,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 16,
+                "filename": "iso27001.pdf"
+            },
+            {
+                "page_end": 3,
+                "filename": "iso27001.pdf",
+                "heading": "Contents\b",
+                "chunk_index": 31,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 3
+            },
+            {
+                "filename": "iso27001.pdf",
+                "chunk_index": 30,
+                "page_end": 3,
+                "page_start": 3,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "Contents\b"
+            }
+        ],
+        "reranker_scores": [
+            5.0,
+            2.0,
+            1.125,
+            -0.75,
+            -0.875
+        ]
+    },
+    {
+        "question": "How should an organization evaluate the effectiveness of its information security management system?",
+        "answer": "An organization evaluates the effectiveness of its information‑security management system by:\n\n1. **Monitoring and measuring** its information‑security performance, then analysing and evaluating the results (with documented evidence of the analysis).【Context 1】\n\n2. **Conducting internal audits** at planned intervals to determine whether the ISMS conforms to the organization’s own requirements and to the standard, and whether it is being effectively implemented and maintained【Context 2】\n\n3. **Performing management reviews** by top management at planned intervals to confirm the ISMS’s continuing suitability, adequacy and effectiveness【Context 4】\n\nThese activities together provide the evidence needed to assess how well the ISMS is achieving its intended outcomes.",
+        "contexts": [
+            "Section: 9.1 ​Monitoring, measurement, analysis and evaluation\n\ne) when the results from monitoring and measurement shall be analysed and evaluated; f) who shall analyse and evaluate these results. Documented information shall be available as evidence of the results. The organization shall evaluate the information security performance and the effectiveness of the information security management system.",
+            "Section: 9.2 ​Internal audit\n\n9.2.1 General --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- The organization shall conduct internal audits at planned intervals to provide information on whether the information security management system:\n\na) conforms to\n\n1) the organization’s own requirements for its information security management system; ﻿\b \b ﻿ 8\n\n2) the requirements of this document;\n\nb) is effectively implemented and maintained. 9.2.2",
+            "Section: 6.1 ​Actions to address risks and opportunities\n\n6.1.1 ​General When planning for the information security management system, the organization shall consider the issues referred to in 4.1 and the requirements referred to in 4.2 and determine the risks and opportunities that need to be addressed to:\n\na) ensure the information security management system can achieve its intended outcome(s);",
+            "Section: 9.3 ​Management review\n\n9.3.1 General Top management shall review the organization's information security management system at planned intervals to ensure its continuing suitability, adequacy and effectiveness. 9.3.2",
+            "Section: 4.3 ​Determining the scope of the information security management system\n\nThe organization shall determine the boundaries and applicability of the information security management system to establish its scope. When determining this scope, the organization shall consider:\n\na) the external and internal issues referred to in 4.1;"
+        ],
+        "ground_truth": "It determines what to monitor and measure, the methods, when monitoring and measurement occur, who performs them, when results are analysed and evaluated, and who evaluates them. It evaluates information security performance and ISMS effectiveness, retains evidence of results, and top management reviews the ISMS at planned intervals for continuing suitability, adequacy and effectiveness.",
+        "source_clause": "Clauses 9.1 and 9.3.1",
+        "source_page": "PDF pp. 14–15",
+        "retrieval_queries": [
+            "How should an organization evaluate the effectiveness of its information security management system?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_100",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_101",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_66",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_104",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_55"
+        ],
+        "retrieved_metadatas": [
+            {
+                "filename": "iso27001.pdf",
+                "heading": "9.1 ​Monitoring, measurement, analysis and evaluation",
+                "page_start": 14,
+                "chunk_index": 100,
+                "page_end": 14,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "chunk_index": 101,
+                "heading": "9.2 ​Internal audit",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 14,
+                "filename": "iso27001.pdf",
+                "page_end": 15
+            },
+            {
+                "page_end": 9,
+                "filename": "iso27001.pdf",
+                "heading": "6.1 ​Actions to address risks and opportunities",
+                "chunk_index": 66,
+                "page_start": 9,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "page_end": 15,
+                "chunk_index": 104,
+                "heading": "9.3 ​Management review",
+                "page_start": 15,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "chunk_index": 55,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "heading": "4.3 ​Determining the scope of the information security management system",
+                "page_start": 8,
+                "page_end": 8
+            }
+        ],
+        "reranker_scores": [
+            4.9375,
+            4.625,
+            4.4375,
+            4.3125,
+            4.125
+        ]
+    },
+    {
+        "question": "Can an organization use controls from sources other than Annex A? Explain the requirement.",
+        "answer": "Yes. The standard allows an organization to design its own controls or obtain them from any source, not only from Annex A. After selecting the necessary controls (step 6.1.3 b), the organization must compare those controls with the list in Annex A (step 6.1.3 c) to verify that no required control has been omitted. The final Statement of Applicability must then list the chosen controls, justify their inclusion, indicate whether they are implemented, and provide justification for any Annex A controls that are excluded. This ensures that while additional or alternative controls may be used, the organization still confirms that all needed controls are covered.",
+        "contexts": [
+            "Section: ​Information security risk treatment\n\nNOTE 2 Annex A contains a list of possible information security controls. Users of this document are directed to Annex A to ensure that no necessary information security controls are overlooked.\n\nNOTE 3 The information security controls listed in Annex A are not exhaustive and additional information security controls can be included if needed.",
+            "Section: ​Information security risk treatment\n\nb) determine all controls that are necessary to implement the information security risk treatment option(s) chosen;\n\nNOTE 1 Organizations can design controls as required, or identify them from any source. c) compare the controls determined in 6.1.3 b) above with those in Annex A and verify that no necessary controls have been omitted;",
+            "Section: Contents\b\n\n10.2 ​Nonconformity and corrective action.............................................................................................................................10 Annex A (normative) Information security controls reference...........................................................................................11",
+            "Section: ​Information security risk treatment\n\nd) produce a Statement of Applicability that contains: — the necessary controls (see 6.1.3 b) and c)); ﻿\b \b ﻿ 4 — justification for their inclusion; — whether the necessary controls are implemented or not; and — the justification for excluding any of the Annex A controls.",
+            "Section: 0.2 Compatibility with other management system standards\n\n. This common approach defined in the Annex SL will be useful for those organizations that choose to operate a single management system that meets the requirements of two or more management system standards. v ﻿ --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`---"
+        ],
+        "ground_truth": "Yes. Organizations may design controls or identify them from any source. They must determine all controls necessary for their selected risk-treatment options, compare them with Annex A to ensure none are omitted, and recognize that Annex A is not exhaustive and additional controls may be included if needed.",
+        "source_clause": "Clause 6.1.3(b)–(c), Notes 1–3",
+        "source_page": "PDF p. 10",
+        "retrieval_queries": [
+            "Can an organization use controls from sources other than Annex A? Explain the requirement."
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_74",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_73",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_31",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_75",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_47"
+        ],
+        "retrieved_metadatas": [
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "​Information security risk treatment",
+                "chunk_index": 74,
+                "page_start": 10,
+                "page_end": 10,
+                "filename": "iso27001.pdf"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "chunk_index": 73,
+                "page_start": 10,
+                "heading": "​Information security risk treatment",
+                "page_end": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_end": 3,
+                "heading": "Contents\b",
+                "page_start": 3,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 31
+            },
+            {
+                "page_start": 10,
+                "chunk_index": 75,
+                "heading": "​Information security risk treatment",
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 11
+            },
+            {
+                "page_end": 6,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "chunk_index": 47,
+                "heading": "0.2 Compatibility with other management system standards",
+                "page_start": 5
+            }
+        ],
+        "reranker_scores": [
+            5.0625,
+            4.0625,
+            -0.6875,
+            -1.0,
+            -1.3125
+        ]
+    },
+    {
+        "question": "What is the exact annual budget an organization must allocate for implementing ISO 27001?",
+        "answer": "I don't know.",
+        "contexts": [
+            "Section: 9.2 ​Internal audit\n\n9.2.1 General --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- The organization shall conduct internal audits at planned intervals to provide information on whether the information security management system:\n\na) conforms to\n\n1) the organization’s own requirements for its information security management system; ﻿\b \b ﻿ 8\n\n2) the requirements of this document;\n\nb) is effectively implemented and maintained. 9.2.2",
+            "Section: Table A.1 (continued)\n\n. 5.31 Legal, statutory, regulatory and contractual requirements Legal, statutory, regulatory and contractual requirements relevant to information security and the organization’s approach to meet these requirements shall be identified, documented and kept up to date. 5.32 Intellectual property rights Control The organization shall implement appropriate procedures to protect intellectual property rights",
+            "Section: 0.1 General\n\n. The establishment and implementation of an organization’s information security management system is influenced by the organization’s needs and objectives, security requirements, the organizational processes used and the size and structure of the organization. All of these influencing factors are expected to change over time",
+            "Section: 0.1 General\n\nThis document has been prepared to provide requirements for establishing, implementing, maintaining and continually improving an information security management system. The adoption of an information security management system is a strategic decision for an organization",
+            "Section: 6.2 ​Information security objectives and planning to achieve them\n\ng) be available as documented information. The organization shall retain documented information on the information security objectives. When planning how to achieve its information security objectives, the organization shall determine:\n\nh) what will be done; i) what resources will be required; j) who will be responsible;\n\nk) when it will be completed; and l) how the results will be evaluated. 6.3"
+        ],
+        "ground_truth": "The supplied ISO/IEC 27001:2022 document does not specify an exact annual budget or fixed monetary amount. It requires the organization to determine and provide the resources needed for the ISMS.",
+        "source_clause": "Not specified; related requirement: Clause 7.1",
+        "source_page": "PDF p. 12",
+        "retrieval_queries": [
+            "What is the exact annual budget an organization must allocate for implementing ISO 27001?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_101",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_131",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_41",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_40",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_79"
+        ],
+        "retrieved_metadatas": [
+            {
+                "page_end": 15,
+                "chunk_index": 101,
+                "filename": "iso27001.pdf",
+                "page_start": 14,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "9.2 ​Internal audit"
+            },
+            {
+                "page_end": 19,
+                "chunk_index": 131,
+                "page_start": 19,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "Table A.1 (continued)",
+                "filename": "iso27001.pdf"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "heading": "0.1 General",
+                "page_start": 5,
+                "chunk_index": 41,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 5
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_start": 5,
+                "page_end": 5,
+                "heading": "0.1 General",
+                "chunk_index": 40,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_start": 11,
+                "page_end": 11,
+                "chunk_index": 79,
+                "heading": "6.2 ​Information security objectives and planning to achieve them",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            }
+        ],
+        "reranker_scores": [
+            -4.3125,
+            -4.875,
+            -4.9375,
+            -5.0,
+            -5.3125
+        ]
+    },
+    {
+        "question": "How many employees must an organization have to qualify for ISO 27001 certification?",
+        "answer": "I don’t know.",
+        "contexts": [
+            "Section: 1 ​Scope\n\n. The requirements set out in this document are generic and are intended to be applicable to all organizations, regardless of type, size or nature. Excluding any of the requirements specified in Clauses 4 to 10 is not acceptable when an organization claims conformity to this document.",
+            "Section: 9.2 ​Internal audit\n\n9.2.1 General --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- The organization shall conduct internal audits at planned intervals to provide information on whether the information security management system:\n\na) conforms to\n\n1) the organization’s own requirements for its information security management system; ﻿\b \b ﻿ 8\n\n2) the requirements of this document;\n\nb) is effectively implemented and maintained. 9.2.2",
+            "Section: 7.2 ​Competence\n\n--``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- The organization shall:\n\na) determine the necessary competence of person(s) doing work under its control that affects its information security performance;\n\nb) ensure that these persons are competent on the basis of appropriate education, training, or experience; c) where applicable, take actions to acquire the necessary competence, and evaluate the effectiveness of the actions taken; and",
+            "Section: Table A.1 (continued)\n\n. 5.31 Legal, statutory, regulatory and contractual requirements Legal, statutory, regulatory and contractual requirements relevant to information security and the organization’s approach to meet these requirements shall be identified, documented and kept up to date. 5.32 Intellectual property rights Control The organization shall implement appropriate procedures to protect intellectual property rights",
+            "Section: 1 ​Scope\n\nThis document specifies the requirements for establishing, implementing, maintaining and continually improving an information security management system within the context of the organization. This document also includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization"
+        ],
+        "ground_truth": "The standard's requirements are generic and intended to apply to all organizations regardless of type, size or nature. It does not specify a minimum employee count.",
+        "source_clause": "Clause 1",
+        "source_page": "PDF p. 7",
+        "retrieval_queries": [
+            "How many employees must an organization have to qualify for ISO 27001 certification?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_49",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_101",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_82",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_131",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_48"
+        ],
+        "retrieved_metadatas": [
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 49,
+                "heading": "1 ​Scope",
+                "filename": "iso27001.pdf",
+                "page_start": 7,
+                "page_end": 7
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 101,
+                "page_end": 15,
+                "page_start": 14,
+                "filename": "iso27001.pdf",
+                "heading": "9.2 ​Internal audit"
+            },
+            {
+                "chunk_index": 82,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 12,
+                "filename": "iso27001.pdf",
+                "heading": "7.2 ​Competence",
+                "page_end": 12
+            },
+            {
+                "chunk_index": 131,
+                "page_end": 19,
+                "page_start": 19,
+                "filename": "iso27001.pdf",
+                "heading": "Table A.1 (continued)",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "page_end": 7,
+                "heading": "1 ​Scope",
+                "page_start": 7,
+                "filename": "iso27001.pdf",
+                "chunk_index": 48,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            }
+        ],
+        "reranker_scores": [
+            -4.1875,
+            -5.1875,
+            -5.4375,
+            -5.6875,
+            -5.8125
+        ]
+    },
+    {
+        "question": "Which specific cloud provider does ISO 27001 require organizations to use?",
+        "answer": "I don't know.",
+        "contexts": [
+            "Section: Table A.1 (continued)\n\n. 5.22 Monitoring, review and change management of supplier services Control The organization shall regularly monitor, review, evaluate and manage change in supplier information security practices and service delivery. 5.23 Information security for use of cloud services Control Processes for acquisition, use, management and exit from cloud services shall be established in accordance with the organization’s information security requirements",
+            "Section: 0.1 General\n\n. This document can be used by internal and external parties to assess the organization's ability to meet the organization’s own information security requirements. The order in which requirements are presented in this document does not reflect their importance or imply the order in which they are to be implemented. The list items are enumerated for reference purpose only",
+            "Section: security management systems —\n\nRequirements Sécurité de l'information, cybersécurité et protection de la vie privée — Systèmes de management de la sécurité de l'information — Exigences Reference number © ISO/IEC 2022",
+            "Section: 2 ​Normative references\n\nThe following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies. ISO/IEC 27000, Information technology — Security techniques — Information security management systems — Overview and vocabulary",
+            "Section: 3 ​Terms and definitions\n\nFor the purposes of this document, the terms and definitions given in ISO/IEC 27000 apply. ISO and IEC maintain terminology databases for use in standardization at the following addresses: — ISO Online browsing platform: available at https://​www​.iso​.org/​obp — IEC Electropedia: available at https://​www​.electropedia​.org/​"
+        ],
+        "ground_truth": "The document does not name or require a specific cloud provider. Its Annex A cloud-services control requires processes for acquiring, using, managing and exiting cloud services in accordance with the organization's information security requirements.",
+        "source_clause": "Annex A, control 5.23",
+        "source_page": "PDF p. 18",
+        "retrieval_queries": [
+            "Which specific cloud provider does ISO 27001 require organizations to use?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_126",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_44",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_2",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_50",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_51"
+        ],
+        "retrieved_metadatas": [
+            {
+                "heading": "Table A.1 (continued)",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 18,
+                "page_start": 18,
+                "filename": "iso27001.pdf",
+                "chunk_index": 126
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 5,
+                "chunk_index": 44,
+                "page_end": 5,
+                "heading": "0.1 General",
+                "filename": "iso27001.pdf"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 1,
+                "filename": "iso27001.pdf",
+                "heading": "security management systems —",
+                "page_start": 1,
+                "chunk_index": 2
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_end": 7,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 7,
+                "heading": "2 ​Normative references",
+                "chunk_index": 50
+            },
+            {
+                "page_start": 7,
+                "chunk_index": 51,
+                "heading": "3 ​Terms and definitions",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 7,
+                "filename": "iso27001.pdf"
+            }
+        ],
+        "reranker_scores": [
+            -2.875,
+            -4.5625,
+            -4.8125,
+            -4.875,
+            -4.9375
+        ]
+    },
+    {
+        "question": "What is the mandatory monetary penalty for failing an ISO 27001 audit?",
+        "answer": "I don't know.",
+        "contexts": [
+            "Section: 9.2 ​Internal audit\n\n9.2.1 General --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- The organization shall conduct internal audits at planned intervals to provide information on whether the information security management system:\n\na) conforms to\n\n1) the organization’s own requirements for its information security management system; ﻿\b \b ﻿ 8\n\n2) the requirements of this document;\n\nb) is effectively implemented and maintained. 9.2.2",
+            "Section: Table A.1 (continued)\n\nControl 8.34 Protection of information sys- tems during audit testing Audit tests and other assurance activities involving assessment of op- erational systems shall be planned and agreed between the tester and appropriate management. --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- ﻿\b \b ﻿ 18",
+            "Section: Contents\b\n\n9.2.2 Internal audit programme.........................................................................................................................................",
+            "Section: Internal audit programme\n\nb) select auditors and conduct audits that ensure objectivity and the impartiality of the audit process; c) ensure that the results of the audits are reported to relevant management; Documented information shall be available as evidence of the implementation of the audit programme(s) and the audit results.",
+            "Section: security management systems —\n\nRequirements Sécurité de l'information, cybersécurité et protection de la vie privée — Systèmes de management de la sécurité de l'information — Exigences Reference number © ISO/IEC 2022"
+        ],
+        "ground_truth": "The supplied ISO/IEC 27001:2022 document does not specify a mandatory monetary penalty for failing an audit.",
+        "source_clause": "Not specified in the supplied document",
+        "source_page": "No supporting clause/page",
+        "retrieval_queries": [
+            "What is the mandatory monetary penalty for failing an ISO 27001 audit?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_101",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_168",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_26",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_103",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_2"
+        ],
+        "retrieved_metadatas": [
+            {
+                "page_end": 15,
+                "heading": "9.2 ​Internal audit",
+                "chunk_index": 101,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "page_start": 14
+            },
+            {
+                "page_end": 24,
+                "filename": "iso27001.pdf",
+                "page_start": 24,
+                "chunk_index": 168,
+                "heading": "Table A.1 (continued)",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "heading": "Contents\b",
+                "filename": "iso27001.pdf",
+                "page_start": 3,
+                "chunk_index": 26,
+                "page_end": 3,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "heading": "Internal audit programme",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 15,
+                "chunk_index": 103,
+                "filename": "iso27001.pdf",
+                "page_end": 15
+            },
+            {
+                "chunk_index": 2,
+                "page_start": 1,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "security management systems —",
+                "page_end": 1
+            }
+        ],
+        "reranker_scores": [
+            -4.6875,
+            -4.875,
+            -5.9375,
+            -6.0,
+            -6.1875
+        ]
+    },
+    {
+        "question": "Does ISO 27001 allow an organization to exclude some security controls when implementing its ISMS?",
+        "answer": "I don’t know.",
+        "contexts": [
+            "Section: ​Information security risk treatment\n\nNOTE 2 Annex A contains a list of possible information security controls. Users of this document are directed to Annex A to ensure that no necessary information security controls are overlooked.\n\nNOTE 3 The information security controls listed in Annex A are not exhaustive and additional information security controls can be included if needed.",
+            "Section: Table A.1 (continued)\n\n. 5.35 Independent review of informa- tion security Control The organization’s approach to managing information security and its implementation including people, processes and technologies shall be reviewed independently at planned intervals, or when significant changes occur",
+            "Section: Bibliography\n\n[1] ISO/IEC 27002:2022, Information security, cybersecurity and privacy protection — Information security controls [2] ISO/IEC 27003, Information technology — Security techniques — Information security management systems — Guidance [3] ISO/IEC 27004, Information technology — Security techniques — Information security management — Monitoring, measurement, analysis and evaluation [4] ISO/IEC 27005, Information security, cybersecurity and privacy protection — Guidance on",
+            "Section: Table A.1 (continued)\n\n. Control 5.36 Compliance with policies, rules and standards for information security Compliance with the organization’s information security policy, top- ic-specific policies, rules and standards shall be regularly reviewed. 5.37 Documented operating proce- dures Operating procedures for information processing facilities shall be documented and made available to personnel who need them. 13",
+            "Section: 1 ​Scope\n\nThis document specifies the requirements for establishing, implementing, maintaining and continually improving an information security management system within the context of the organization. This document also includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization"
+        ],
+        "ground_truth": "Yes. The organization determines the controls necessary for its risk treatment and the Statement of Applicability must include the justification for excluding any Annex A controls. However, an organization claiming conformity cannot exclude requirements in Clauses 4 through 10.",
+        "source_clause": "Clause 6.1.3(d); Clause 1",
+        "source_page": "PDF pp. 7, 11",
+        "retrieval_queries": [
+            "Does ISO 27001 allow an organization to exclude some security controls when implementing its ISMS?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_74",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_134",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_169",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_135",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_48"
+        ],
+        "retrieved_metadatas": [
+            {
+                "filename": "iso27001.pdf",
+                "page_start": 10,
+                "page_end": 10,
+                "chunk_index": 74,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "​Information security risk treatment"
+            },
+            {
+                "page_end": 19,
+                "chunk_index": 134,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 19,
+                "heading": "Table A.1 (continued)",
+                "filename": "iso27001.pdf"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 169,
+                "page_end": 26,
+                "filename": "iso27001.pdf",
+                "heading": "Bibliography",
+                "page_start": 25
+            },
+            {
+                "page_end": 19,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 135,
+                "page_start": 19,
+                "heading": "Table A.1 (continued)",
+                "filename": "iso27001.pdf"
+            },
+            {
+                "page_start": 7,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 7,
+                "heading": "1 ​Scope",
+                "chunk_index": 48,
+                "filename": "iso27001.pdf"
+            }
+        ],
+        "reranker_scores": [
+            -2.25,
+            -2.875,
+            -3.0,
+            -3.1875,
+            -3.3125
+        ]
+    },
+    {
+        "question": "How should an organization decide which information security controls it needs?",
+        "answer": "An organization should first determine the controls that are required to implement the information‑security risk‑treatment options it has selected. It can design its own controls or identify existing ones from any source. After that, it should compare the list it has produced with the controls listed in Annex A to verify that no necessary control has been omitted, adding any additional controls that are needed because Annex A is not exhaustive.",
+        "contexts": [
+            "Section: ​Information security risk treatment\n\nb) determine all controls that are necessary to implement the information security risk treatment option(s) chosen;\n\nNOTE 1 Organizations can design controls as required, or identify them from any source. c) compare the controls determined in 6.1.3 b) above with those in Annex A and verify that no necessary controls have been omitted;",
+            "Section: Table A.1 (continued)\n\n5.12 Classification of information Control Information shall be classified according to the information security needs of the organization based on confidentiality, integrity, availability and relevant interested party requirements. 5.13 Labelling of information Control An appropriate set of procedures for information labelling shall be developed and implemented in accordance with the information clas- sification scheme adopted by the organization",
+            "Section: ​Information security risk treatment\n\nNOTE 2 Annex A contains a list of possible information security controls. Users of this document are directed to Annex A to ensure that no necessary information security controls are overlooked.\n\nNOTE 3 The information security controls listed in Annex A are not exhaustive and additional information security controls can be included if needed.",
+            "Section: Table A.1 (continued)\n\nControl 5.25 Assessment and decision on in- formation security events Control The organization shall assess information security events and decide if they are to be categorized as information security incidents. 5.26 Response to information security incidents Control Information security incidents shall be responded to in accordance with the documented procedures",
+            "Section: 9.1 ​Monitoring, measurement, analysis and evaluation\n\nThe organization shall determine:\n\na) what needs to be monitored and measured, including information security processes and controls;\n\nb) the methods for monitoring, measurement, analysis and evaluation, as applicable, to ensure valid results. The methods selected should produce comparable and reproducible results to be considered valid; c) when the monitoring and measuring shall be performed;\n\nd) who shall monitor and measure;"
+        ],
+        "ground_truth": "It selects risk-treatment options based on risk-assessment results, determines all controls necessary to implement those options, compares the controls with Annex A to check that none are omitted, and documents the necessary controls and their justifications in the Statement of Applicability.",
+        "source_clause": "Clause 6.1.3",
+        "source_page": "PDF pp. 10–11",
+        "retrieval_queries": [
+            "How should an organization decide which information security controls it needs?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_73",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_120",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_74",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_128",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_99"
+        ],
+        "retrieved_metadatas": [
+            {
+                "filename": "iso27001.pdf",
+                "page_start": 10,
+                "chunk_index": 73,
+                "page_end": 10,
+                "heading": "​Information security risk treatment",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "chunk_index": 120,
+                "page_start": 18,
+                "heading": "Table A.1 (continued)",
+                "page_end": 18,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "page_start": 10,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 10,
+                "chunk_index": 74,
+                "heading": "​Information security risk treatment"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_end": 19,
+                "heading": "Table A.1 (continued)",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 128,
+                "page_start": 19
+            },
+            {
+                "page_start": 14,
+                "chunk_index": 99,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 14,
+                "heading": "9.1 ​Monitoring, measurement, analysis and evaluation",
+                "filename": "iso27001.pdf"
+            }
+        ],
+        "reranker_scores": [
+            4.375,
+            3.625,
+            3.5,
+            3.125,
+            2.0
+        ]
+    },
+    {
+        "question": "What is the relationship between an organization's information security risks and its selection of security controls?",
+        "answer": "The organization first assesses its information‑security risks. Based on the risk‑assessment results it selects appropriate risk‑treatment options, and then determines the controls needed to implement those options. Thus, the choice of security controls is directly driven by the identified risks and the treatment options chosen to address them, ensuring that no necessary control is omitted.",
+        "contexts": [
+            "Section: ​Information security risk treatment\n\nb) determine all controls that are necessary to implement the information security risk treatment option(s) chosen;\n\nNOTE 1 Organizations can design controls as required, or identify them from any source. c) compare the controls determined in 6.1.3 b) above with those in Annex A and verify that no necessary controls have been omitted;",
+            "Section: Table A.1 (continued)\n\n. 5.18 Access rights Control Control Access rights to information and other associated assets shall be provisioned, reviewed, modified and removed in accordance with the organization’s topic-specific policy on and rules for access control. 5.19 Information security in supplier relationships Control Processes and procedures shall be defined and implemented to manage the information security risks associated with the use of supplier’s products or services",
+            "Section: ​Information security risk treatment\n\nThe organization shall define and apply an information security risk treatment process to:\n\na) select appropriate information security risk treatment options, taking account of the risk assessment results;",
+            "Section: 0.1 General\n\nimportant that the information security management system is part of and integrated with the organization’s processes and overall management structure and that information security is considered in the design of processes, information systems, and controls. It is expected that an information security management system implementation will be scaled in accordance with the needs of the organization",
+            "Section: Table A.1 (continued)\n\n. 5.27 Learning from information se- curity incidents Knowledge gained from information security incidents shall be used to strengthen and improve the information security controls. 5.28 Collection of evidence Control Control The organization shall establish and implement procedures for the iden- tification, collection, acquisition and preservation of evidence related to information security events"
+        ],
+        "ground_truth": "The controls are determined to implement the risk-treatment options selected after considering the risk-assessment results. The organization checks the resulting controls against Annex A and may include additional controls where needed.",
+        "source_clause": "Clause 6.1.3",
+        "source_page": "PDF p. 10",
+        "retrieval_queries": [
+            "What is the relationship between an organization's information security risks and its selection of security controls?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_73",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_123",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_72",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_43",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_129"
+        ],
+        "retrieved_metadatas": [
+            {
+                "chunk_index": 73,
+                "page_start": 10,
+                "page_end": 10,
+                "filename": "iso27001.pdf",
+                "heading": "​Information security risk treatment",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 18,
+                "chunk_index": 123,
+                "filename": "iso27001.pdf",
+                "heading": "Table A.1 (continued)",
+                "page_end": 18
+            },
+            {
+                "chunk_index": 72,
+                "filename": "iso27001.pdf",
+                "page_end": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 10,
+                "heading": "​Information security risk treatment"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 5,
+                "filename": "iso27001.pdf",
+                "page_start": 5,
+                "heading": "0.1 General",
+                "chunk_index": 43
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_start": 19,
+                "chunk_index": 129,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "Table A.1 (continued)",
+                "page_end": 19
+            }
+        ],
+        "reranker_scores": [
+            3.5625,
+            1.875,
+            1.625,
+            -0.125,
+            -0.25
+        ]
+    },
+    {
+        "question": "Does ISO 27001 require every organization to implement all controls listed in Annex A?",
+        "answer": "No. ISO 27001 does not require an organization to implement every control listed in Annex A.  \n\nAnnex A provides a catalogue of possible information‑security controls, but the standard states that organizations must **determine the controls necessary for their chosen risk‑treatment options** (Context 2) and then **compare those controls with Annex A to ensure no required control has been omitted** (Context 2).  \n\nWhen producing the Statement of Applicability, the organization must list the necessary controls, justify their inclusion, indicate whether they are implemented, and **provide justification for any Annex A controls that are excluded** (Context 4).  \n\nThus, organizations select only the controls that are needed for their specific risk treatment and may exclude others, provided they document the reasons.",
+        "contexts": [
+            "Section: ​Information security risk treatment\n\nNOTE 2 Annex A contains a list of possible information security controls. Users of this document are directed to Annex A to ensure that no necessary information security controls are overlooked.\n\nNOTE 3 The information security controls listed in Annex A are not exhaustive and additional information security controls can be included if needed.",
+            "Section: ​Information security risk treatment\n\nb) determine all controls that are necessary to implement the information security risk treatment option(s) chosen;\n\nNOTE 1 Organizations can design controls as required, or identify them from any source. c) compare the controls determined in 6.1.3 b) above with those in Annex A and verify that no necessary controls have been omitted;",
+            "Section: Table A.1 (continued)\n\n. 5.14 Information transfer Control Information transfer rules, procedures, or agreements shall be in place for all types of transfer facilities within the organization and between the organization and other parties. 5.15 Access control Control Rules to control physical and logical access to information and other associated assets shall be established and implemented based on busi- ness and information security requirements",
+            "Section: ​Information security risk treatment\n\nd) produce a Statement of Applicability that contains: — the necessary controls (see 6.1.3 b) and c)); ﻿\b \b ﻿ 4 — justification for their inclusion; — whether the necessary controls are implemented or not; and — the justification for excluding any of the Annex A controls.",
+            "Section: Organizational controls\n\n. 5.4 Management responsibilities Control Management shall require all personnel to apply information security in accordance with the established information security policy, top- ic-specific policies and procedures of the organization. 5.5 Contact with authorities Control Control The organization shall establish and maintain contact with relevant authorities"
+        ],
+        "ground_truth": "No. Annex A is a reference list to help ensure necessary controls are not overlooked; it is not exhaustive. The organization determines the controls it needs for its risk treatment and records justifications for excluding Annex A controls in the Statement of Applicability.",
+        "source_clause": "Clause 6.1.3(b)–(d), Notes 2–3",
+        "source_page": "PDF pp. 10–11",
+        "retrieval_queries": [
+            "Does ISO 27001 require every organization to implement all controls listed in Annex A?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_74",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_73",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_121",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_75",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_116"
+        ],
+        "retrieved_metadatas": [
+            {
+                "heading": "​Information security risk treatment",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "page_end": 10,
+                "chunk_index": 74,
+                "page_start": 10
+            },
+            {
+                "heading": "​Information security risk treatment",
+                "page_start": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "page_end": 10,
+                "chunk_index": 73
+            },
+            {
+                "heading": "Table A.1 (continued)",
+                "page_end": 18,
+                "chunk_index": 121,
+                "filename": "iso27001.pdf",
+                "page_start": 18,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 75,
+                "heading": "​Information security risk treatment",
+                "page_start": 10,
+                "page_end": 11
+            },
+            {
+                "page_start": 17,
+                "page_end": 17,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "chunk_index": 116,
+                "heading": "Organizational controls"
+            }
+        ],
+        "reranker_scores": [
+            1.75,
+            -0.125,
+            -2.0625,
+            -2.25,
+            -2.4375
+        ]
+    },
+    {
+        "question": "Explain how an organization identifies risks, selects treatment options, and determines the controls needed to address those risks.",
+        "answer": "An organization follows a defined **information‑security risk‑treatment process**:\n\n1. **Identify the risks** – The organization first carries out a risk assessment and uses its results as the basis for the next step.  \n\n2. **Select treatment options** – According to the assessment results, it chooses appropriate risk‑treatment options (Context 1).\n\n3. **Determine the needed controls** – For each chosen option the organization identifies **all controls** required to implement it (Context 2).  \n   - It then compares these controls with the controls listed in Annex A to confirm that no necessary control has been omitted (Context 2).\n\n4. **Document the decisions** – The organization prepares a **Statement of Applicability** that lists the necessary controls, justifies their inclusion, states whether they are implemented, and explains any exclusions from Annex A (Context 5).\n\n5. **Create and approve the treatment plan** – It formulates an **information‑security risk‑treatment plan**, obtains the risk owners’ approval and acceptance of any residual risk, and retains documented information about the whole process (Context 4).\n\n6. **Implement and retain evidence** – The organization implements the treatment plan and keeps documented records of the results (Context 3).\n\nThus, risks are identified through assessment, treatment options are selected based on that assessment, and the required controls are determined, verified against Annex A, and documented before the plan is approved and executed.",
+        "contexts": [
+            "Section: ​Information security risk treatment\n\nThe organization shall define and apply an information security risk treatment process to:\n\na) select appropriate information security risk treatment options, taking account of the risk assessment results;",
+            "Section: ​Information security risk treatment\n\nb) determine all controls that are necessary to implement the information security risk treatment option(s) chosen;\n\nNOTE 1 Organizations can design controls as required, or identify them from any source. c) compare the controls determined in 6.1.3 b) above with those in Annex A and verify that no necessary controls have been omitted;",
+            "Section: 8.3 ​Information security risk treatment\n\nThe organization shall implement the information security risk treatment plan. The organization shall retain documented information of the results of the information security risk treatment.",
+            "Section: ​Information security risk treatment\n\ne) formulate an information security risk treatment plan; and f) obtain risk owners’ approval of the information security risk treatment plan and acceptance of the residual information security risks. The organization shall retain documented information about the information security risk treatment process.",
+            "Section: ​Information security risk treatment\n\nd) produce a Statement of Applicability that contains: — the necessary controls (see 6.1.3 b) and c)); ﻿\b \b ﻿ 4 — justification for their inclusion; — whether the necessary controls are implemented or not; and — the justification for excluding any of the Annex A controls."
+        ],
+        "ground_truth": "It applies its risk-assessment process to identify risks to confidentiality, integrity and availability, identify risk owners, analyse consequences and likelihood, determine risk levels, and prioritize risks. It then selects treatment options, determines necessary controls, compares them with Annex A, documents the controls in the Statement of Applicability, prepares a treatment plan and obtains risk-owner approval and residual-risk acceptance.",
+        "source_clause": "Clauses 6.1.2–6.1.3",
+        "source_page": "PDF pp. 10–11",
+        "retrieval_queries": [
+            "Explain how an organization identifies risks, selects treatment options, and determines the controls needed to address those risks."
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_72",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_73",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_98",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_76",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_75"
+        ],
+        "retrieved_metadatas": [
+            {
+                "heading": "​Information security risk treatment",
+                "chunk_index": 72,
+                "filename": "iso27001.pdf",
+                "page_end": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 10
+            },
+            {
+                "page_start": 10,
+                "filename": "iso27001.pdf",
+                "heading": "​Information security risk treatment",
+                "chunk_index": 73,
+                "page_end": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "page_start": 14,
+                "chunk_index": 98,
+                "page_end": 14,
+                "filename": "iso27001.pdf",
+                "heading": "8.3 ​Information security risk treatment",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 11,
+                "chunk_index": 76,
+                "heading": "​Information security risk treatment",
+                "page_start": 11,
+                "filename": "iso27001.pdf"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 75,
+                "page_end": 11,
+                "page_start": 10,
+                "heading": "​Information security risk treatment",
+                "filename": "iso27001.pdf"
+            }
+        ],
+        "reranker_scores": [
+            4.4375,
+            4.375,
+            1.1875,
+            0.8125,
+            0.5625
+        ]
+    },
+    {
+        "question": "How do internal audits and management reviews contribute to the continual improvement of an ISMS?",
+        "answer": "Internal audits and management reviews work together to drive continual improvement of the ISMS.\n\n* **Internal audits** – carried out at planned intervals – give the organization objective information on whether the ISMS **conforms to its own requirements and to the standard** and whether it is **effectively implemented and maintained** (Context 5). The audit results become part of the performance feedback that is fed into the management‑review process (Context 2, item 3).\n\n* **Management reviews** – performed by top management at planned intervals – consider that feedback together with other inputs such as trends in nonconformities, monitoring results, risk‑assessment outcomes and opportunities for improvement (Context 2). The review’s **results include decisions on continual‑improvement opportunities and any needed changes to the ISMS** (Context 1).\n\n* By **identifying gaps and nonconformities** through audits and then **evaluating them in management reviews**, the organization can decide on corrective actions, updates to policies, or other enhancements, thereby **continually improving the suitability, adequacy and effectiveness of the ISMS** (Context 3).",
+        "contexts": [
+            "Section: Management review results\n\nThe results of the management review shall include decisions related to continual improvement opportunities and any needs for changes to the information security management system. 9 Documented information shall be available as evidence of the results of management reviews.",
+            "Section: Management review inputs\n\nd) feedback on the information security performance, including trends in:\n\n1) nonconformities and corrective actions;\n\n2) monitoring and measurement results;\n\n3) audit results;\n\n4) fulfilment of information security objectives;\n\ne) feedback from interested parties; f) results of risk assessment and status of risk treatment plan;\n\ng) opportunities for continual improvement. 9.3.3",
+            "Section: 10.1 ​Continual improvement\n\nThe organization shall continually improve the suitability, adequacy and effectiveness of the information security management system.",
+            "Section: 9.3 ​Management review\n\n9.3.1 General Top management shall review the organization's information security management system at planned intervals to ensure its continuing suitability, adequacy and effectiveness. 9.3.2",
+            "Section: 9.2 ​Internal audit\n\n9.2.1 General --``,,,,,``````,,,,,`,`,`,`,,`,-`-`,,`,,`,`,,`--- The organization shall conduct internal audits at planned intervals to provide information on whether the information security management system:\n\na) conforms to\n\n1) the organization’s own requirements for its information security management system; ﻿\b \b ﻿ 8\n\n2) the requirements of this document;\n\nb) is effectively implemented and maintained. 9.2.2"
+        ],
+        "ground_truth": "Internal audits provide information on conformity and whether the ISMS is effectively implemented and maintained. Management reviews consider audit results and other performance feedback, risk-assessment results, treatment-plan status and improvement opportunities. Review outputs include decisions on continual-improvement opportunities and changes needed to the ISMS.",
+        "source_clause": "Clauses 9.2 and 9.3.2–9.3.3; 10.1",
+        "source_page": "PDF pp. 14–16",
+        "retrieval_queries": [
+            "How do internal audits and management reviews contribute to the continual improvement of an ISMS?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_107",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_106",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_108",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_104",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_101"
+        ],
+        "retrieved_metadatas": [
+            {
+                "heading": "Management review results",
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 16,
+                "page_start": 15,
+                "chunk_index": 107
+            },
+            {
+                "page_end": 15,
+                "heading": "Management review inputs",
+                "page_start": 15,
+                "chunk_index": 106,
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "page_end": 16,
+                "page_start": 16,
+                "chunk_index": 108,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "heading": "10.1 ​Continual improvement"
+            },
+            {
+                "page_end": 15,
+                "page_start": 15,
+                "filename": "iso27001.pdf",
+                "chunk_index": 104,
+                "heading": "9.3 ​Management review",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "chunk_index": 101,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 15,
+                "filename": "iso27001.pdf",
+                "heading": "9.2 ​Internal audit",
+                "page_start": 14
+            }
+        ],
+        "reranker_scores": [
+            3.0625,
+            1.875,
+            1.375,
+            1.25,
+            1.125
+        ]
+    },
+    {
+        "question": "What steps should an organization take when it identifies a nonconformity, and how should it prevent the issue from recurring?",
+        "answer": "When a nonconformity is identified, the organization should follow these steps:\n\n1. **React to the nonconformity**  \n   - **Control and correct** the problem.  \n   - **Deal with any consequences** that have arisen.\n\n2. **Evaluate the need for corrective action** to eliminate the cause so it does not recur or appear elsewhere:  \n   - **Review the nonconformity** to understand what happened.  \n   - **Determine the causes** of the nonconformity.  \n   - **Check for similar nonconformities** that already exist or could potentially occur.\n\n3. **Implement the necessary actions** to address the causes.\n\n4. **Review the effectiveness** of the corrective actions taken.\n\n5. **Make changes to the information‑security management system (ISMS)** if required.\n\n6. **Document the process**, including the nature of the nonconformity, the actions taken, and the results of those actions.\n\nBy systematically identifying causes, assessing related risks, implementing corrective measures, and verifying their effectiveness, the organization prevents the issue from recurring.",
+        "contexts": [
+            "Section: 10.2 ​Nonconformity and corrective action\n\nWhen a nonconformity occurs, the organization shall:\n\na) react to the nonconformity, and as applicable:\n\n1) take action to control and correct it;\n\n2) deal with the consequences;\n\nb) evaluate the need for action to eliminate the causes of nonconformity, in order that it does not recur or occur elsewhere, by:\n\n1) reviewing the nonconformity;\n\n2) determining the causes of the nonconformity; and",
+            "Section: 10.2 ​Nonconformity and corrective action\n\n3) determining if similar nonconformities exist, or could potentially occur; c) implement any action needed;\n\nd) review the effectiveness of any corrective action taken; and",
+            "Section: 10.2 ​Nonconformity and corrective action\n\ne) make changes to the information security management system, if necessary. Corrective actions shall be appropriate to the effects of the nonconformities encountered. Documented information shall be available as evidence of: f) the nature of the nonconformities and any subsequent actions taken,\n\ng) the results of any corrective action. ﻿\b \b ﻿ 10",
+            "Section: Contents\b\n\n10.2 ​Nonconformity and corrective action.............................................................................................................................10 Annex A (normative) Information security controls reference...........................................................................................11",
+            "Section: 6.1 ​Actions to address risks and opportunities\n\nb) prevent, or reduce, undesired effects; c) achieve continual improvement. The organization shall plan:\n\nd) actions to address these risks and opportunities; and\n\ne) how to\n\n1) integrate and implement the actions into its information security management system processes; and\n\n2) evaluate the effectiveness of these actions. 3 6.1.2"
+        ],
+        "ground_truth": "It controls and corrects the nonconformity, deals with consequences, reviews it, determines its causes, checks whether similar issues exist or could occur, implements necessary action, reviews corrective-action effectiveness, and changes the ISMS if necessary. It retains documented evidence of the nonconformity, actions and results.",
+        "source_clause": "Clause 10.2",
+        "source_page": "PDF p. 16",
+        "retrieval_queries": [
+            "What steps should an organization take when it identifies a nonconformity, and how should it prevent the issue from recurring?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_109",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_110",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_111",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_31",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_67"
+        ],
+        "retrieved_metadatas": [
+            {
+                "heading": "10.2 ​Nonconformity and corrective action",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 16,
+                "filename": "iso27001.pdf",
+                "chunk_index": 109,
+                "page_end": 16
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 110,
+                "page_end": 16,
+                "filename": "iso27001.pdf",
+                "page_start": 16,
+                "heading": "10.2 ​Nonconformity and corrective action"
+            },
+            {
+                "filename": "iso27001.pdf",
+                "chunk_index": 111,
+                "heading": "10.2 ​Nonconformity and corrective action",
+                "page_end": 16,
+                "page_start": 16,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 3,
+                "filename": "iso27001.pdf",
+                "heading": "Contents\b",
+                "chunk_index": 31,
+                "page_start": 3
+            },
+            {
+                "page_start": 9,
+                "chunk_index": 67,
+                "filename": "iso27001.pdf",
+                "heading": "6.1 ​Actions to address risks and opportunities",
+                "page_end": 10,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            }
+        ],
+        "reranker_scores": [
+            5.9375,
+            2.875,
+            1.25,
+            -1.0625,
+            -2.1875
+        ]
+    },
+    {
+        "question": "How does an organization establish its ISMS scope, and what factors must it consider when doing so?",
+        "answer": "An organization establishes the scope of its Information Security Management System (ISMS) by defining the **boundaries and applicability** of the system and recording this definition as documented information (ISO 4.3).\n\nWhen setting that scope it must take into account:\n\n1. **External and internal issues** that affect its ability to achieve the ISMS objectives (ISO 4.1).  \n2. **Requirements** relevant to the ISMS (ISO 4.2).  \n3. **Interfaces and dependencies** between its own activities and those of other organizations (ISO 4.3).  \n4. The organization’s **needs and objectives, security requirements, the processes it uses, and its size and structure**—all of which can evolve over time (ISO 0.1).  \n\nBy evaluating these factors, the organization can define a clear, documented scope that reflects what parts of the organization and which activities are covered by the ISMS.",
+        "contexts": [
+            "Section: 4.3 ​Determining the scope of the information security management system\n\nThe organization shall determine the boundaries and applicability of the information security management system to establish its scope. When determining this scope, the organization shall consider:\n\na) the external and internal issues referred to in 4.1;",
+            "Section: 4.3 ​Determining the scope of the information security management system\n\nb) the requirements referred to in 4.2; c) interfaces and dependencies between activities performed by the organization, and those that are performed by other organizations. The scope shall be available as documented information.",
+            "Section: 4.1 ​Understanding the organization and its context\n\nThe organization shall determine external and internal issues that are relevant to its purpose and that affect its ability to achieve the intended outcome(s) of its information security management system.\n\nNOTE Determining these issues refers to establishing the external and internal context of the organization considered in Clause 5.4.1 of ISO 31000:2018[5].",
+            "Section: 0.1 General\n\n. The establishment and implementation of an organization’s information security management system is influenced by the organization’s needs and objectives, security requirements, the organizational processes used and the size and structure of the organization. All of these influencing factors are expected to change over time",
+            "Section: 1 ​Scope\n\nThis document specifies the requirements for establishing, implementing, maintaining and continually improving an information security management system within the context of the organization. This document also includes requirements for the assessment and treatment of information security risks tailored to the needs of the organization"
+        ],
+        "ground_truth": "It determines the boundaries and applicability of the ISMS. It considers external and internal issues, relevant interested-party requirements, and interfaces and dependencies between its activities and those performed by other organizations. The scope must be available as documented information.",
+        "source_clause": "Clause 4.3",
+        "source_page": "PDF p. 8",
+        "retrieval_queries": [
+            "How does an organization establish its ISMS scope, and what factors must it consider when doing so?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_55",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_56",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_53",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_41",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_48"
+        ],
+        "retrieved_metadatas": [
+            {
+                "heading": "4.3 ​Determining the scope of the information security management system",
+                "page_end": 8,
+                "page_start": 8,
+                "chunk_index": 55,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf"
+            },
+            {
+                "page_start": 8,
+                "page_end": 8,
+                "filename": "iso27001.pdf",
+                "chunk_index": 56,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "4.3 ​Determining the scope of the information security management system"
+            },
+            {
+                "page_start": 7,
+                "heading": "4.1 ​Understanding the organization and its context",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 53,
+                "page_end": 7,
+                "filename": "iso27001.pdf"
+            },
+            {
+                "chunk_index": 41,
+                "heading": "0.1 General",
+                "filename": "iso27001.pdf",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 5,
+                "page_end": 5
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "1 ​Scope",
+                "filename": "iso27001.pdf",
+                "page_start": 7,
+                "page_end": 7,
+                "chunk_index": 48
+            }
+        ],
+        "reranker_scores": [
+            6.8125,
+            4.6875,
+            3.5625,
+            2.5625,
+            2.5
+        ]
+    },
+    {
+        "question": "What documented information must an organization retain regarding information security risk assessment and risk treatment?",
+        "answer": "The organization must keep documented information for both activities:\n\n* **Information‑security risk assessment**\n  * Documentation of the **risk‑assessment process** itself.  \n  * Documentation of the **results of the risk assessments**.\n\n* **Information‑security risk treatment**\n  * Documentation of the **risk‑treatment process** (including the treatment plan).  \n  * Documentation of the **results of the risk‑treatment activities**.",
+        "contexts": [
+            "Section: ​Information security risk assessment\n\n2) prioritize the analysed risks for risk treatment. The organization shall retain documented information about the information security risk assessment process. 6.1.3",
+            "Section: ​Information security risk treatment\n\ne) formulate an information security risk treatment plan; and f) obtain risk owners’ approval of the information security risk treatment plan and acceptance of the residual information security risks. The organization shall retain documented information about the information security risk treatment process.",
+            "Section: 8.3 ​Information security risk treatment\n\nThe organization shall implement the information security risk treatment plan. The organization shall retain documented information of the results of the information security risk treatment.",
+            "Section: 8.2 ​Information security risk assessment\n\nThe organization shall perform information security risk assessments at planned intervals or when significant changes are proposed or occur, taking account of the criteria established in 6.1.2 a). The organization shall retain documented information of the results of the information security risk assessments.",
+            "Section: Contents\b\n\n. 7 8.2 ​Information security risk assessment............................................................................................................................... 8 8.3 ​Information security risk treatment.................................................................................................................................."
+        ],
+        "ground_truth": "It retains documented information about the information security risk-assessment process and its results, and about the risk-treatment process and its results.",
+        "source_clause": "Clauses 6.1.2, 6.1.3, 8.2 and 8.3",
+        "source_page": "PDF pp. 10–11, 14",
+        "retrieval_queries": [
+            "What documented information must an organization retain regarding information security risk assessment and risk treatment?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_71",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_76",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_98",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_97",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_23"
+        ],
+        "retrieved_metadatas": [
+            {
+                "chunk_index": 71,
+                "page_start": 10,
+                "page_end": 10,
+                "filename": "iso27001.pdf",
+                "heading": "​Information security risk assessment",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "page_end": 11,
+                "chunk_index": 76,
+                "filename": "iso27001.pdf",
+                "heading": "​Information security risk treatment",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 11
+            },
+            {
+                "heading": "8.3 ​Information security risk treatment",
+                "page_start": 14,
+                "chunk_index": 98,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 14,
+                "filename": "iso27001.pdf"
+            },
+            {
+                "page_start": 14,
+                "heading": "8.2 ​Information security risk assessment",
+                "page_end": 14,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "chunk_index": 97,
+                "filename": "iso27001.pdf"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "heading": "Contents\b",
+                "page_start": 3,
+                "page_end": 3,
+                "chunk_index": 23
+            }
+        ],
+        "reranker_scores": [
+            7.125,
+            6.1875,
+            5.9375,
+            5.1875,
+            3.9375
+        ]
+    },
+    {
+        "question": "What responsibilities does top management have regarding the information security management system?",
+        "answer": "Top management’s responsibilities for the information security management system (ISMS) are set out in several clauses of the standard:\n\n* **Leadership and commitment** – ensure that an information‑security policy and measurable information‑security objectives are established and aligned with the organization’s strategic direction. (§ 5.1 a)  \n\n* **Assignment of roles** – make sure that responsibilities and authorities for all information‑security‑related roles are defined, communicated, and assigned throughout the organization. (§ 5.3)  \n\n* **Conformance** – take responsibility and authority for guaranteeing that the ISMS meets the requirements of the standard. (§ 5.3 a)  \n\n* **Performance reporting** – ensure that performance of the ISMS is reported to top management, and may delegate the reporting responsibilities to appropriate persons. (§ 5.3 b)  \n\n* **Management review** – conduct planned reviews of the ISMS to confirm its continuing suitability, adequacy, and effectiveness. (§ 9.3)  \n\n* **Integration** – ensure the ISMS is integrated with the organization’s overall processes and management structure, and that it is scaled to meet the organization’s needs. (§ 0.1)  \n\nThese points capture the duties that top management must fulfil with respect to the ISMS.",
+        "contexts": [
+            "Section: 5.3 ​Organizational roles, responsibilities and authorities\n\nb) reporting on the performance of the information security management system to top management.\n\nNOTE Top management can also assign responsibilities and authorities for reporting performance of the information security management system within the organization.",
+            "Section: 5.3 ​Organizational roles, responsibilities and authorities\n\nTop management shall ensure that the responsibilities and authorities for roles relevant to information security are assigned and communicated within the organization. Top management shall assign the responsibility and authority for:\n\na) ensuring that the information security management system conforms to the requirements of this document;",
+            "Section: 5.1 ​Leadership and commitment\n\nTop management shall demonstrate leadership and commitment with respect to the information security management system by:\n\na) ensuring the information security policy and the information security objectives are established and are compatible with the strategic direction of the organization;",
+            "Section: 9.3 ​Management review\n\n9.3.1 General Top management shall review the organization's information security management system at planned intervals to ensure its continuing suitability, adequacy and effectiveness. 9.3.2",
+            "Section: 0.1 General\n\nimportant that the information security management system is part of and integrated with the organization’s processes and overall management structure and that information security is considered in the design of processes, information systems, and controls. It is expected that an information security management system implementation will be scaled in accordance with the needs of the organization"
+        ],
+        "ground_truth": "Top management demonstrates leadership and commitment by ensuring the information security policy and objectives are established and aligned with strategic direction; integrating ISMS requirements into organizational processes; making resources available; communicating the importance of effective information security management; ensuring intended outcomes; directing and supporting people; promoting continual improvement; and supporting relevant management roles. It also establishes the policy, assigns relevant responsibilities and authorities, and reviews the ISMS at planned intervals.",
+        "source_clause": "Clauses 5.1–5.3 and 9.3.1",
+        "source_page": "PDF pp. 8–9, 15",
+        "retrieval_queries": [
+            "What responsibilities does top management have regarding the information security management system?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_65",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_64",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_58",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_104",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_43"
+        ],
+        "retrieved_metadatas": [
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 9,
+                "page_end": 9,
+                "filename": "iso27001.pdf",
+                "heading": "5.3 ​Organizational roles, responsibilities and authorities",
+                "chunk_index": 65
+            },
+            {
+                "chunk_index": 64,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "5.3 ​Organizational roles, responsibilities and authorities",
+                "filename": "iso27001.pdf",
+                "page_end": 9,
+                "page_start": 9
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_start": 8,
+                "page_end": 8,
+                "chunk_index": 58,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "heading": "5.1 ​Leadership and commitment"
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "heading": "9.3 ​Management review",
+                "chunk_index": 104,
+                "page_end": 15,
+                "page_start": 15
+            },
+            {
+                "chunk_index": 43,
+                "page_start": 5,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "heading": "0.1 General",
+                "page_end": 5
+            }
+        ],
+        "reranker_scores": [
+            6.5,
+            6.0,
+            5.8125,
+            5.1875,
+            3.75
+        ]
+    },
+    {
+        "question": "What should an organization monitor, measure, analyse, and evaluate regarding information security performance?",
+        "answer": "An organization should:\n\n* **Monitor and measure** its information‑security **processes and controls** (the elements that need to be watched to assure the ISMS works).  \n* **Analyze and evaluate** the results of that monitoring, including:\n  * Trends in **non‑conformities and corrective actions**,\n  * The **monitoring‑ and measurement‑result trends** themselves,\n  * **Audit results**,\n  * The degree to which **information‑security objectives are being fulfilled**,\n  * **Feedback from interested parties**,\n  * Outcomes of **risk assessments and the status of risk‑treatment plans**, and\n  * Identified **opportunities for continual improvement**.\n\nThese items together constitute what the organization should monitor, measure, analyse, and evaluate to assess its information‑security performance.",
+        "contexts": [
+            "Section: 9.1 ​Monitoring, measurement, analysis and evaluation\n\ne) when the results from monitoring and measurement shall be analysed and evaluated; f) who shall analyse and evaluate these results. Documented information shall be available as evidence of the results. The organization shall evaluate the information security performance and the effectiveness of the information security management system.",
+            "Section: 9.1 ​Monitoring, measurement, analysis and evaluation\n\nThe organization shall determine:\n\na) what needs to be monitored and measured, including information security processes and controls;\n\nb) the methods for monitoring, measurement, analysis and evaluation, as applicable, to ensure valid results. The methods selected should produce comparable and reproducible results to be considered valid; c) when the monitoring and measuring shall be performed;\n\nd) who shall monitor and measure;",
+            "Section: Management review inputs\n\nd) feedback on the information security performance, including trends in:\n\n1) nonconformities and corrective actions;\n\n2) monitoring and measurement results;\n\n3) audit results;\n\n4) fulfilment of information security objectives;\n\ne) feedback from interested parties; f) results of risk assessment and status of risk treatment plan;\n\ng) opportunities for continual improvement. 9.3.3",
+            "Section: Table A.1 (continued)\n\n. 5.22 Monitoring, review and change management of supplier services Control The organization shall regularly monitor, review, evaluate and manage change in supplier information security practices and service delivery. 5.23 Information security for use of cloud services Control Processes for acquisition, use, management and exit from cloud services shall be established in accordance with the organization’s information security requirements",
+            "Section: 5.3 ​Organizational roles, responsibilities and authorities\n\nb) reporting on the performance of the information security management system to top management.\n\nNOTE Top management can also assign responsibilities and authorities for reporting performance of the information security management system within the organization."
+        ],
+        "ground_truth": "It determines what to monitor and measure, including information security processes and controls; the methods used; when monitoring and measurement occur; who performs them; when results are analysed and evaluated; and who performs that analysis and evaluation. It evaluates information security performance and ISMS effectiveness and retains documented evidence of results.",
+        "source_clause": "Clause 9.1",
+        "source_page": "PDF p. 14",
+        "retrieval_queries": [
+            "What should an organization monitor, measure, analyse, and evaluate regarding information security performance?"
+        ],
+        "retrieved_chunk_ids": [
+            "fe67272c-6d87-4da5-86a4-622faadf3995_100",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_99",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_106",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_126",
+            "fe67272c-6d87-4da5-86a4-622faadf3995_65"
+        ],
+        "retrieved_metadatas": [
+            {
+                "heading": "9.1 ​Monitoring, measurement, analysis and evaluation",
+                "chunk_index": 100,
+                "filename": "iso27001.pdf",
+                "page_end": 14,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 14
+            },
+            {
+                "filename": "iso27001.pdf",
+                "page_start": 14,
+                "heading": "9.1 ​Monitoring, measurement, analysis and evaluation",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_end": 14,
+                "chunk_index": 99
+            },
+            {
+                "heading": "Management review inputs",
+                "filename": "iso27001.pdf",
+                "page_start": 15,
+                "page_end": 15,
+                "chunk_index": 106,
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995"
+            },
+            {
+                "heading": "Table A.1 (continued)",
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "filename": "iso27001.pdf",
+                "page_end": 18,
+                "page_start": 18,
+                "chunk_index": 126
+            },
+            {
+                "document_id": "fe67272c-6d87-4da5-86a4-622faadf3995",
+                "page_start": 9,
+                "page_end": 9,
+                "filename": "iso27001.pdf",
+                "chunk_index": 65,
+                "heading": "5.3 ​Organizational roles, responsibilities and authorities"
+            }
+        ],
+        "reranker_scores": [
+            6.6875,
+            4.9375,
+            4.0625,
+            2.625,
+            0.5
+        ]
+    }
+]

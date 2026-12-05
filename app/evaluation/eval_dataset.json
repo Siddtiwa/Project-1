@@ -1,0 +1,242 @@
+[
+  {
+    "question": "What are the four main activities involved in establishing an information security management system?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "The ISMS is to be established, implemented, maintained and continually improved.",
+    "source_clause": "Clause 1; Introduction 0.1",
+    "source_page": "PDF p. 7"
+  },
+  {
+    "question": "What does an organization need to consider when determining the scope of its ISMS?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "The organization determines the ISMS boundaries and applicability. It considers relevant external and internal issues, relevant interested-party requirements, and interfaces and dependencies between its own activities and activities performed by other organizations. The scope must be available as documented information.",
+    "source_clause": "Clause 4.3",
+    "source_page": "PDF p. 8"
+  },
+  {
+    "question": "What is the purpose of information security risk assessment?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "The organization applies a defined process to identify risks to the confidentiality, integrity and availability of information within the ISMS scope and identify risk owners. It analyses potential consequences, likelihood and risk levels, then evaluates risks against its criteria and prioritizes them for treatment.",
+    "source_clause": "Clause 6.1.2",
+    "source_page": "PDF p. 10"
+  },
+  {
+    "question": "What must an organization do after identifying information security risks?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It analyses and evaluates the identified risks, compares them with established risk criteria and prioritizes them for treatment. It then selects appropriate treatment options, determines necessary controls, prepares a risk-treatment plan, obtains risk-owner approval of the plan and acceptance of residual risks, and retains documented information about the assessment and treatment processes. It must implement the treatment plan.",
+    "source_clause": "Clauses 6.1.2, 6.1.3 and 8.3",
+    "source_page": "PDF pp. 10–11, 14"
+  },
+  {
+    "question": "What information must be retained about information security objectives?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "The organization must retain documented information on its information security objectives. When planning how to achieve them, it determines what will be done, what resources are required, who is responsible, when it will be completed, and how results will be evaluated.",
+    "source_clause": "Clause 6.2",
+    "source_page": "PDF p. 11"
+  },
+  {
+    "question": "How frequently must an organization conduct internal audits?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "Internal audits must be conducted at planned intervals. The organization establishes the audit programme, including its frequency, and considers the importance of the processes concerned and the results of previous audits. The standard does not set a fixed annual frequency.",
+    "source_clause": "Clauses 9.2.1–9.2.2",
+    "source_page": "PDF p. 15"
+  },
+  {
+    "question": "What must an internal audit determine?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "Whether the ISMS conforms to the organization's own ISMS requirements and the requirements of the standard, and whether it is effectively implemented and maintained.",
+    "source_clause": "Clause 9.2.1",
+    "source_page": "PDF p. 14–15"
+  },
+  {
+    "question": "Who is responsible for ensuring that the information security policy is established?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "Top management shall establish the information security policy.",
+    "source_clause": "Clause 5.2",
+    "source_page": "PDF p. 9"
+  },
+  {
+    "question": "What must an organization do when a nonconformity occurs?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It must react by controlling and correcting the nonconformity and dealing with its consequences. It evaluates the need to eliminate the causes by reviewing the nonconformity, determining its causes and checking whether similar nonconformities exist or could occur. It implements necessary action, reviews corrective-action effectiveness, changes the ISMS if necessary, and retains documented evidence of the nonconformity, actions and results.",
+    "source_clause": "Clause 10.2",
+    "source_page": "PDF p. 16"
+  },
+  {
+    "question": "What should an organization consider when selecting information security risk treatment options?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It must take account of the results of the information security risk assessment when selecting appropriate risk-treatment options.",
+    "source_clause": "Clause 6.1.3(a)",
+    "source_page": "PDF p. 10"
+  },
+  {
+    "question": "Explain the relationship between risk assessment, risk treatment, and the Statement of Applicability.",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "Risk assessment identifies, analyses and evaluates information security risks and prioritizes them for treatment. Risk treatment selects options and determines the controls needed to implement them, checks those controls against Annex A, and produces a treatment plan. The Statement of Applicability lists necessary controls, justifies their inclusion, states whether they are implemented, and justifies exclusion of Annex A controls.",
+    "source_clause": "Clauses 6.1.2–6.1.3",
+    "source_page": "PDF pp. 10–11"
+  },
+  {
+    "question": "How does an organization determine which Annex A controls are necessary?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It first determines all controls necessary to implement its chosen risk-treatment options. It then compares those controls with Annex A to verify that no necessary controls have been omitted. Annex A is not exhaustive, so additional controls may be included if needed. The necessary controls and justifications are recorded in the Statement of Applicability.",
+    "source_clause": "Clause 6.1.3(b)–(d)",
+    "source_page": "PDF pp. 10–11"
+  },
+  {
+    "question": "What is the difference between correcting a nonconformity and addressing its consequences?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "Correcting a nonconformity means taking action to control and fix the nonconformity itself. Dealing with its consequences means addressing the effects resulting from that nonconformity.",
+    "source_clause": "Clause 10.2(a)",
+    "source_page": "PDF p. 16"
+  },
+  {
+    "question": "How should an organization evaluate the effectiveness of its information security management system?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It determines what to monitor and measure, the methods, when monitoring and measurement occur, who performs them, when results are analysed and evaluated, and who evaluates them. It evaluates information security performance and ISMS effectiveness, retains evidence of results, and top management reviews the ISMS at planned intervals for continuing suitability, adequacy and effectiveness.",
+    "source_clause": "Clauses 9.1 and 9.3.1",
+    "source_page": "PDF pp. 14–15"
+  },
+  {
+    "question": "Can an organization use controls from sources other than Annex A? Explain the requirement.",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "Yes. Organizations may design controls or identify them from any source. They must determine all controls necessary for their selected risk-treatment options, compare them with Annex A to ensure none are omitted, and recognize that Annex A is not exhaustive and additional controls may be included if needed.",
+    "source_clause": "Clause 6.1.3(b)–(c), Notes 1–3",
+    "source_page": "PDF p. 10"
+  },
+  {
+    "question": "What is the exact annual budget an organization must allocate for implementing ISO 27001?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "The supplied ISO/IEC 27001:2022 document does not specify an exact annual budget or fixed monetary amount. It requires the organization to determine and provide the resources needed for the ISMS.",
+    "source_clause": "Not specified; related requirement: Clause 7.1",
+    "source_page": "PDF p. 12"
+  },
+  {
+    "question": "How many employees must an organization have to qualify for ISO 27001 certification?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "The standard's requirements are generic and intended to apply to all organizations regardless of type, size or nature. It does not specify a minimum employee count.",
+    "source_clause": "Clause 1",
+    "source_page": "PDF p. 7"
+  },
+  {
+    "question": "Which specific cloud provider does ISO 27001 require organizations to use?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "The document does not name or require a specific cloud provider. Its Annex A cloud-services control requires processes for acquiring, using, managing and exiting cloud services in accordance with the organization's information security requirements.",
+    "source_clause": "Annex A, control 5.23",
+    "source_page": "PDF p. 18"
+  },
+  {
+    "question": "What is the mandatory monetary penalty for failing an ISO 27001 audit?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "The supplied ISO/IEC 27001:2022 document does not specify a mandatory monetary penalty for failing an audit.",
+    "source_clause": "Not specified in the supplied document",
+    "source_page": "No supporting clause/page"
+  },
+  {
+    "question": "Does ISO 27001 allow an organization to exclude some security controls when implementing its ISMS?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "Yes. The organization determines the controls necessary for its risk treatment and the Statement of Applicability must include the justification for excluding any Annex A controls. However, an organization claiming conformity cannot exclude requirements in Clauses 4 through 10.",
+    "source_clause": "Clause 6.1.3(d); Clause 1",
+    "source_page": "PDF pp. 7, 11"
+  },
+  {
+    "question": "How should an organization decide which information security controls it needs?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It selects risk-treatment options based on risk-assessment results, determines all controls necessary to implement those options, compares the controls with Annex A to check that none are omitted, and documents the necessary controls and their justifications in the Statement of Applicability.",
+    "source_clause": "Clause 6.1.3",
+    "source_page": "PDF pp. 10–11"
+  },
+  {
+    "question": "What is the relationship between an organization's information security risks and its selection of security controls?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "The controls are determined to implement the risk-treatment options selected after considering the risk-assessment results. The organization checks the resulting controls against Annex A and may include additional controls where needed.",
+    "source_clause": "Clause 6.1.3",
+    "source_page": "PDF p. 10"
+  },
+  {
+    "question": "Does ISO 27001 require every organization to implement all controls listed in Annex A?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "No. Annex A is a reference list to help ensure necessary controls are not overlooked; it is not exhaustive. The organization determines the controls it needs for its risk treatment and records justifications for excluding Annex A controls in the Statement of Applicability.",
+    "source_clause": "Clause 6.1.3(b)–(d), Notes 2–3",
+    "source_page": "PDF pp. 10–11"
+  },
+  {
+    "question": "Explain how an organization identifies risks, selects treatment options, and determines the controls needed to address those risks.",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It applies its risk-assessment process to identify risks to confidentiality, integrity and availability, identify risk owners, analyse consequences and likelihood, determine risk levels, and prioritize risks. It then selects treatment options, determines necessary controls, compares them with Annex A, documents the controls in the Statement of Applicability, prepares a treatment plan and obtains risk-owner approval and residual-risk acceptance.",
+    "source_clause": "Clauses 6.1.2–6.1.3",
+    "source_page": "PDF pp. 10–11"
+  },
+  {
+    "question": "How do internal audits and management reviews contribute to the continual improvement of an ISMS?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "Internal audits provide information on conformity and whether the ISMS is effectively implemented and maintained. Management reviews consider audit results and other performance feedback, risk-assessment results, treatment-plan status and improvement opportunities. Review outputs include decisions on continual-improvement opportunities and changes needed to the ISMS.",
+    "source_clause": "Clauses 9.2 and 9.3.2–9.3.3; 10.1",
+    "source_page": "PDF pp. 14–16"
+  },
+  {
+    "question": "What steps should an organization take when it identifies a nonconformity, and how should it prevent the issue from recurring?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It controls and corrects the nonconformity, deals with consequences, reviews it, determines its causes, checks whether similar issues exist or could occur, implements necessary action, reviews corrective-action effectiveness, and changes the ISMS if necessary. It retains documented evidence of the nonconformity, actions and results.",
+    "source_clause": "Clause 10.2",
+    "source_page": "PDF p. 16"
+  },
+  {
+    "question": "How does an organization establish its ISMS scope, and what factors must it consider when doing so?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It determines the boundaries and applicability of the ISMS. It considers external and internal issues, relevant interested-party requirements, and interfaces and dependencies between its activities and those performed by other organizations. The scope must be available as documented information.",
+    "source_clause": "Clause 4.3",
+    "source_page": "PDF p. 8"
+  },
+  {
+    "question": "What documented information must an organization retain regarding information security risk assessment and risk treatment?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It retains documented information about the information security risk-assessment process and its results, and about the risk-treatment process and its results.",
+    "source_clause": "Clauses 6.1.2, 6.1.3, 8.2 and 8.3",
+    "source_page": "PDF pp. 10–11, 14"
+  },
+  {
+    "question": "What responsibilities does top management have regarding the information security management system?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "Top management demonstrates leadership and commitment by ensuring the information security policy and objectives are established and aligned with strategic direction; integrating ISMS requirements into organizational processes; making resources available; communicating the importance of effective information security management; ensuring intended outcomes; directing and supporting people; promoting continual improvement; and supporting relevant management roles. It also establishes the policy, assigns relevant responsibilities and authorities, and reviews the ISMS at planned intervals.",
+    "source_clause": "Clauses 5.1–5.3 and 9.3.1",
+    "source_page": "PDF pp. 8–9, 15"
+  },
+  {
+    "question": "What should an organization monitor, measure, analyse, and evaluate regarding information security performance?",
+    "answer": "",
+    "contexts": [],
+    "ground_truth": "It determines what to monitor and measure, including information security processes and controls; the methods used; when monitoring and measurement occur; who performs them; when results are analysed and evaluated; and who performs that analysis and evaluation. It evaluates information security performance and ISMS effectiveness and retains documented evidence of results.",
+    "source_clause": "Clause 9.1",
+    "source_page": "PDF p. 14"
+  }
+]

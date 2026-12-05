@@ -55,10 +55,16 @@ def query_documents(request: QueryRequest):
         reranker_scores = results["reranker_scores"][0]
 
         if not retrieved_documents:
-            raise HTTPException(
-                status_code=404,
-                detail="No relevant documents found.",
-            )
+            return {
+        "question": request.question,
+        "retrieval_question": retrieval_question,
+        "retrieval_queries": retrieval_queries,
+        "answer": (
+            "I couldn't find sufficiently relevant information "
+            "in the uploaded documents to answer this question."
+        ),
+        "sources": [],
+        }
 
         # 4. Prepare context.
         context = "\n\n".join(
