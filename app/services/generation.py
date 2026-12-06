@@ -93,6 +93,10 @@ Return ONLY a valid JSON array containing exactly two strings.
             content = content.replace("```json", "", 1)
             content = content.replace("```", "").strip()
 
+        print("\n========== RAW LLM RESPONSE ==========")
+        print(repr(content))
+        print("=====================================\n")
+        
         queries = json.loads(content)
 
         if (

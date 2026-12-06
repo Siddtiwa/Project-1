@@ -1,3 +1,4 @@
+
 import logging
 
 from fastapi import APIRouter, HTTPException
@@ -14,6 +15,11 @@ logger = logging.getLogger(__name__)
 
 router = APIRouter()
 
+ABSTENTION_MESSAGE = (
+    "I couldn't find sufficiently relevant information "
+    "in the uploaded documents to answer this question."
+)
+
 
 @router.post("/query")
 def query_documents(request: QueryRequest):
@@ -25,24 +31,21 @@ def query_documents(request: QueryRequest):
             for message in request.chat_history
         ]
 
-        # 2. Generate two standalone retrieval queries.
+        # 2. Generate standalone retrieval queries.
         retrieval_queries = generate_retrieval_queries(
             request.question,
             chat_history,
         )
 
-        retrieval_question = retrieval_queries[0]
+        if not retrieval_queries:
+            raise ValueError("No retrieval queries were generated.")
 
-        print("\n" + "=" * 60)
-        print("ORIGINAL QUESTION:", request.question)
-        print("RETRIEVAL QUERIES:", retrieval_queries)
-        print("CHAT HISTORY:", chat_history)
-        print("=" * 60)
+        retrieval_question = retrieval_queries[0]
 
         logger.info("Original question: %s", request.question)
         logger.info("Retrieval queries: %s", retrieval_queries)
 
-        # 3. Retrieve using both queries.
+        # 3. Retrieve documents.
         results = retrieve_documents(
             retrieval_queries,
             request.top_k,
@@ -54,46 +57,100 @@ def query_documents(request: QueryRequest):
         rrf_scores = results["rrf_scores"][0]
         reranker_scores = results["reranker_scores"][0]
 
-        if not retrieved_documents:
-            return {
-        "question": request.question,
-        "retrieval_question": retrieval_question,
-        "retrieval_queries": retrieval_queries,
-        "answer": (
-            "I couldn't find sufficiently relevant information "
-            "in the uploaded documents to answer this question."
-        ),
-        "sources": [],
-        }
+        # 4. Validate evidence.
+        # Documents have already been ranked by the retrieval pipeline.
+        # Do not reject documents solely because their reranker score is negative.
 
-        # 4. Prepare context.
-        context = "\n\n".join(
-            f"Context {i + 1}:\n{document}"
-            for i, document in enumerate(retrieved_documents)
+        evidence = []
+
+        for document, metadata, distance, rrf_score, reranker_score in zip(
+            retrieved_documents,
+            retrieved_metadata,
+            dense_distances,
+            rrf_scores,
+            reranker_scores,
+        ):
+
+            if not document or not document.strip():
+                continue
+
+            evidence.append({
+                "document": document,
+                "metadata": metadata,
+                "distance": distance,
+                "rrf_score": rrf_score,
+                "reranker_score": reranker_score,
+            })
+
+        # 5. Log evidence gate diagnostics.
+        best_evidence_score = max(
+            (
+                item["reranker_score"]
+                for item in evidence
+            ),
+            default=None,
         )
 
-        # 5. Generate conversational answer.
+        logger.info(
+            "Evidence gate: retrieved=%s, usable=%s, best_score=%s",
+            len(retrieved_documents),
+            len(evidence),
+            best_evidence_score,
+        )
+
+        print("\n" + "=" * 60)
+        print("EVIDENCE GATE DEBUG")
+        print("Evidence filtering: non-empty documents only")
+        print("Retrieved documents:", len(retrieved_documents))
+        print("Usable evidence:", len(evidence))
+
+        for item in evidence:
+            print(
+                "Score:", item["reranker_score"],
+                "| Chunk:", item["metadata"].get("chunk_index"),
+                "| Length:", len(item["document"]),
+            )
+
+        print("=" * 60)
+
+        # 6. Abstain if no usable evidence exists.
+        if not evidence:
+
+            logger.warning(
+                "Abstaining: no usable evidence was retrieved."
+            )
+
+            return {
+                "question": request.question,
+                "retrieval_question": retrieval_question,
+                "retrieval_queries": retrieval_queries,
+                "answer": ABSTENTION_MESSAGE,
+                "sources": [],
+            }
+
+        # 7. Build context from accepted evidence only.
+        context = "\n\n".join(
+            f"Context {i + 1}:\n{item['document']}"
+            for i, item in enumerate(evidence)
+        )
+
+        # 8. Generate answer.
         answer = generate_answer(
             request.question,
             context,
             chat_history,
         )
 
-        # 6. Prepare sources.
+        # 9. Prepare source metadata.
         sources = []
 
-        for metadata, distance, rrf_score, reranker_score in zip(
-            retrieved_metadata,
-            dense_distances,
-            rrf_scores,
-            reranker_scores,
-        ):
+        for item in evidence:
+            metadata = item["metadata"]
+
             sources.append({
-                "filename": metadata["filename"],
-                "chunk_index": metadata["chunk_index"],
-                "dense_distance": distance,
-                "rrf_score": rrf_score,
-                "reranker_score": reranker_score,
+                "document": metadata.get("source", "Unknown"),
+                "chunk_index": metadata.get("chunk_index"),
+                "reranker_score": item["reranker_score"],
             })
 
         return {
@@ -104,19 +161,10 @@ def query_documents(request: QueryRequest):
             "sources": sources,
         }
 
-    except HTTPException:
-        raise
-
-    except ValueError as e:
-        raise HTTPException(
-            status_code=400,
-            detail=str(e),
-        )
-
-    except Exception:
-        logger.exception("Unexpected error in /query endpoint")
+    except Exception as e:
+        logger.exception("Query processing failed: %s", str(e))
 
         raise HTTPException(
             status_code=500,
-            detail="Query processing failed. Check server logs.",
+            detail="An error occurred while processing your query.",
         )

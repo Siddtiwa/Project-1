@@ -15,7 +15,6 @@ MIN_CANDIDATES = 30
 
 RERANK_CANDIDATE_MULTIPLIER = 3
 MIN_RERANK_CANDIDATES = 30
-MIN_RERANKER_SCORE = 0.0  # Preliminary threshold; requires evaluation.
 
 
 def tokenize(text: str) -> list[str]:
@@ -23,9 +22,7 @@ def tokenize(text: str) -> list[str]:
 
 
 def normalize_chunk(text: str) -> str:
-    """
-    Normalize whitespace for duplicate chunk detection.
-    """
+    """Normalize whitespace for duplicate chunk detection."""
     return re.sub(r"\s+", " ", (text or "")).strip()
 
 
@@ -33,7 +30,6 @@ def retrieve_documents(
     question: str | list[str],
     top_k: int = 10,
 ):
-
     if top_k < 1:
         raise ValueError("top_k must be at least 1.")
 
@@ -182,7 +178,6 @@ def retrieve_documents(
     seen_chunks = set()
 
     for chunk_id in rrf_ranked_ids:
-
         normalized_text = normalize_chunk(
             document_map[chunk_id]
         )
@@ -240,27 +235,22 @@ def retrieve_documents(
                 float(score),
             )
 
-    # 9. Rank by the highest score across all queries.
+    # 9. Rank by the highest reranker score.
     reranked_indices = sorted(
         enumerate(combined_reranker_scores),
         key=lambda item: item[1],
         reverse=True,
     )
 
-    # Keep only candidates that meet the minimum relevance threshold.
-    relevant_results = [
-    (index, score)
-    for index, score in reranked_indices
-    if score >= MIN_RERANKER_SCORE
-    ]
-
-    final_ranked = relevant_results[:top_k]
+    # Keep the top-ranked candidates regardless of score sign.
+    # Reranker scores are ranking signals, not universal
+    # relevance probabilities. Negative scores can be relevant.
+    final_ranked = reranked_indices[:top_k]
 
     logger.info(
-    "Relevance filtering: threshold=%.2f, before=%s, after=%s",
-    MIN_RERANKER_SCORE,
-    len(reranked_indices),
-    len(final_ranked),
+        "Reranking complete: candidates=%s, returned=%s",
+        len(reranked_indices),
+        len(final_ranked),
     )
 
     # 10. Prepare final results.
@@ -310,7 +300,8 @@ def retrieve_documents(
         print("Text:", document_map[chunk_id])
 
     logger.info(
-        "Multi-query retrieval: queries=%s, candidates=%s, unique_candidates=%s, reranked=%s",
+        "Multi-query retrieval: queries=%s, candidates=%s, "
+        "unique_candidates=%s, reranked=%s",
         len(queries),
         len(rrf_ranked_ids),
         len(unique_ranked_ids),

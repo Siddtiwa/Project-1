@@ -232,6 +232,3 @@ for metric in metric_names:
 
 
 print("\nEvaluation finished.")
-
-
-

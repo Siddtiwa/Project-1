@@ -31,6 +31,23 @@ ATTACHED_ELEMENT_TYPES = {
     "example",
 }
 
+# Only these labels are treated as actual section boundaries.
+# Other elements classified as headings are retained as content.
+SECTION_HEADING_PATTERN = re.compile(
+    r"^(?:"
+    r"PROFESSIONAL SUMMARY|SUMMARY|"
+    r"PROFESSIONAL EXPERIENCE|WORK EXPERIENCE|EXPERIENCE|"
+    r"EDUCATION|ACADEMIC BACKGROUND|"
+    r"TECHNICAL SKILLS|SKILLS|"
+    r"PROJECTS|CERTIFICATIONS|"
+    r"ADDITIONAL STRENGTHS|"
+    r"ACHIEVEMENTS|"
+    r"PUBLICATIONS|"
+    r"LANGUAGES"
+    r")$",
+    re.IGNORECASE,
+)
+
 
 def recursive_chunking(text: str) -> list[str]:
     """Split oversized text while preserving content."""
@@ -210,10 +227,17 @@ def split_into_chunks(pages: list[dict]) -> list[dict]:
             if not text:
                 continue
 
-            if element.get("type") == "heading":
+            is_section_heading = bool(
+                SECTION_HEADING_PATTERN.fullmatch(text)
+            )
+
+            if is_section_heading:
                 flush_section()
                 current_heading = text
+
             else:
+                # Includes content lines classified as headings,
+                # such as degree names and university details.
                 add_element(element, page_number)
 
     flush_section()
